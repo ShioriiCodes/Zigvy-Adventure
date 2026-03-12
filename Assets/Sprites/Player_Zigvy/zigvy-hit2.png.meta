@@ -1,0 +1,548 @@
+fileFormatVersion: 2
+guid: e2e980b0c3e128e4bb6bfdc9c451ef54
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -48035239830658523
+    second: zigvy-hit2_0
+  - first:
+      213: -9107296143868909661
+    second: zigvy-hit2_1
+  - first:
+      213: 6791306564398051101
+    second: zigvy-hit2_2
+  - first:
+      213: -1838722406072305672
+    second: zigvy-hit2_3
+  - first:
+      213: 8932224219820920679
+    second: zigvy-hit2_4
+  - first:
+      213: 7123253659340605179
+    second: zigvy-hit2_5
+  - first:
+      213: 3826427839577366801
+    second: zigvy-hit2_6
+  - first:
+      213: 6387448141011820198
+    second: zigvy-hit2_7
+  - first:
+      213: 32399463551408240
+    second: zigvy-hit2_8
+  - first:
+      213: -6243078837084306694
+    second: zigvy-hit2_9
+  - first:
+      213: 6136873185295844012
+    second: zigvy-hit2_10
+  - first:
+      213: 8694468789612927265
+    second: zigvy-hit2_11
+  - first:
+      213: -461199845904627592
+    second: zigvy-hit2_12
+  - first:
+      213: -5444334320241953816
+    second: zigvy-hit2_13
+  - first:
+      213: 4558728831557321066
+    second: zigvy-hit2_14
+  - first:
+      213: 5421818826399947946
+    second: zigvy-hit2_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 150
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: zigvy-hit2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3797
+        width: 1273
+        height: 1265
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52261313438555ff0800000000000000
+      internalID: -48035239830658523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zigvy-hit2_1
+      rect:
+        serializedVersion: 2
+        x: 1273
+        y: 3797
+        width: 1273
+        height: 1265
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a7a860e8626c9180800000000000000
+      internalID: -9107296143868909661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zigvy-hit2_2
+      rect:
+        serializedVersion: 2
+        x: 2546
+        y: 3797
+        width: 1273
+        height: 1265
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1f69b3a6519f3e50800000000000000
+      internalID: 6791306564398051101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zigvy-hit2_3
+      rect:
+        serializedVersion: 2
+        x: 3819
+        y: 3797
+        width: 1273
+        height: 1265
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f73281b6bb8b76e0800000000000000
+      internalID: -1838722406072305672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zigvy-hit2_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2532
+        width: 1273
+        height: 1265
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76f019c5a92a5fb70800000000000000
+      internalID: 8932224219820920679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zigvy-hit2_5
+      rect:
+        serializedVersion: 2
+        x: 1273
+        y: 2532
+        width: 1273
+        height: 1265
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf68ff96671ead260800000000000000
+      internalID: 7123253659340605179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zigvy-hit2_6
+      rect:
+        serializedVersion: 2
+        x: 2546
+        y: 2532
+        width: 1273
+        height: 1265
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 111aca8c8d33a1530800000000000000
+      internalID: 3826427839577366801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zigvy-hit2_7
+      rect:
+        serializedVersion: 2
+        x: 3819
+        y: 2532
+        width: 1273
+        height: 1265
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ae1d3afd36c4a850800000000000000
+      internalID: 6387448141011820198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zigvy-hit2_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1267
+        width: 1273
+        height: 1265
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07815e3f32b137000800000000000000
+      internalID: 32399463551408240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zigvy-hit2_9
+      rect:
+        serializedVersion: 2
+        x: 1273
+        y: 1267
+        width: 1273
+        height: 1265
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af2c4daffd02c59a0800000000000000
+      internalID: -6243078837084306694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zigvy-hit2_10
+      rect:
+        serializedVersion: 2
+        x: 2546
+        y: 1267
+        width: 1273
+        height: 1265
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca2cd21c5ad8a2550800000000000000
+      internalID: 6136873185295844012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zigvy-hit2_11
+      rect:
+        serializedVersion: 2
+        x: 3819
+        y: 1267
+        width: 1273
+        height: 1265
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12959938c45f8a870800000000000000
+      internalID: 8694468789612927265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zigvy-hit2_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 1273
+        height: 1265
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 878c3660f2d7999f0800000000000000
+      internalID: -461199845904627592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zigvy-hit2_13
+      rect:
+        serializedVersion: 2
+        x: 1273
+        y: 2
+        width: 1273
+        height: 1265
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e3b283f7c6d174b0800000000000000
+      internalID: -5444334320241953816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zigvy-hit2_14
+      rect:
+        serializedVersion: 2
+        x: 2546
+        y: 2
+        width: 1273
+        height: 1265
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a614e4818bbd34f30800000000000000
+      internalID: 4558728831557321066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zigvy-hit2_15
+      rect:
+        serializedVersion: 2
+        x: 3819
+        y: 2
+        width: 1273
+        height: 1265
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aac18102f7b2e3b40800000000000000
+      internalID: 5421818826399947946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: be36404f92454ce409f3956b5331db92
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":4.0},"gridSpriteSize":{"x":1273.0,"y":1265.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      zigvy-hit2_0: -48035239830658523
+      zigvy-hit2_1: -9107296143868909661
+      zigvy-hit2_10: 6136873185295844012
+      zigvy-hit2_11: 8694468789612927265
+      zigvy-hit2_12: -461199845904627592
+      zigvy-hit2_13: -5444334320241953816
+      zigvy-hit2_14: 4558728831557321066
+      zigvy-hit2_15: 5421818826399947946
+      zigvy-hit2_2: 6791306564398051101
+      zigvy-hit2_3: -1838722406072305672
+      zigvy-hit2_4: 8932224219820920679
+      zigvy-hit2_5: 7123253659340605179
+      zigvy-hit2_6: 3826427839577366801
+      zigvy-hit2_7: 6387448141011820198
+      zigvy-hit2_8: 32399463551408240
+      zigvy-hit2_9: -6243078837084306694
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

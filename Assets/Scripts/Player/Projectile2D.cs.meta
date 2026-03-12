@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: efddff028d62e954ebdd16aa8fbc9031
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - impactVfxPrefab: {fileID: 1804503994819988407, guid: 5cbc452ae5a099b4b9c4e6c188ef90c1, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

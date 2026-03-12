@@ -1,0 +1,644 @@
+fileFormatVersion: 2
+guid: c1554b58b059e5e4db44cfb40e38da1b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2837594628276128399
+    second: santelmo-hit_0
+  - first:
+      213: -6344353570050338413
+    second: santelmo-hit_1
+  - first:
+      213: 9143692530509377060
+    second: santelmo-hit_2
+  - first:
+      213: -593873979175727211
+    second: santelmo-hit_3
+  - first:
+      213: 7167492857319730735
+    second: santelmo-hit_4
+  - first:
+      213: -5828856631904362408
+    second: santelmo-hit_5
+  - first:
+      213: 4000992644710345884
+    second: santelmo-hit_6
+  - first:
+      213: 7705079688101911045
+    second: santelmo-hit_7
+  - first:
+      213: -5127851792350993891
+    second: santelmo-hit_8
+  - first:
+      213: 4954000371803952689
+    second: santelmo-hit_9
+  - first:
+      213: -484216854280297164
+    second: santelmo-hit_10
+  - first:
+      213: 3275539556398939533
+    second: santelmo-hit_11
+  - first:
+      213: -4452643768927980795
+    second: santelmo-hit_12
+  - first:
+      213: 8963244601197732779
+    second: santelmo-hit_13
+  - first:
+      213: -5145358133973529946
+    second: santelmo-hit_14
+  - first:
+      213: 5892111663401542347
+    second: santelmo-hit_15
+  - first:
+      213: -858223974864748515
+    second: santelmo-hit_16
+  - first:
+      213: -1712083501776817622
+    second: santelmo-hit_17
+  - first:
+      213: -254526504566077417
+    second: santelmo-hit_18
+  - first:
+      213: -2330759388491146741
+    second: santelmo-hit_19
+  - first:
+      213: 191503394644402781
+    second: santelmo-hit_20
+  - first:
+      213: 9112800170492765106
+    second: santelmo-hit_21
+  - first:
+      213: 1889510467268997941
+    second: santelmo-hit_22
+  - first:
+      213: 7698704626660390546
+    second: santelmo-hit_23
+  - first:
+      213: 4899075126661860863
+    second: santelmo-hit_24
+  - first:
+      213: 4971129483872542594
+    second: santelmo-hit_25
+  - first:
+      213: 426125816743299603
+    second: santelmo-hit_26
+  - first:
+      213: 8791713342540172126
+    second: santelmo-hit_27
+  - first:
+      213: 4831486348325619615
+    second: santelmo-hit_28
+  - first:
+      213: 8544387116864669151
+    second: santelmo-hit_29
+  - first:
+      213: 3833261807129514369
+    second: santelmo-hit_30
+  - first:
+      213: -7669872186295396128
+    second: santelmo-hit_31
+  - first:
+      213: -5516640252788529571
+    second: santelmo-hit_32
+  - first:
+      213: 7859522255566928705
+    second: santelmo-hit_33
+  - first:
+      213: 7381316642640713122
+    second: santelmo-hit_34
+  - first:
+      213: -7622191466613063627
+    second: santelmo-hit_35
+  - first:
+      213: 5434153890132859210
+    second: santelmo-hit_36
+  - first:
+      213: -4473825418272459575
+    second: santelmo-hit_37
+  - first:
+      213: 7876006200159522560
+    second: santelmo-hit_38
+  - first:
+      213: -1758756446729404442
+    second: santelmo-hit_39
+  - first:
+      213: 947499851906338789
+    second: santelmo-hit_40
+  - first:
+      213: 9207158040115646747
+    second: santelmo-hit_41
+  - first:
+      213: 7668722097786835877
+    second: santelmo-hit_42
+  - first:
+      213: 3795418828819619213
+    second: santelmo-hit_43
+  - first:
+      213: 3197452734930818504
+    second: santelmo-hit_44
+  - first:
+      213: 7461499567324973507
+    second: santelmo-hit_45
+  - first:
+      213: -2438436211859072188
+    second: santelmo-hit_46
+  - first:
+      213: 1145745827403706505
+    second: santelmo-hit_47
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: santelmo-hit_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 5760
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1757b0548b6de98d0800000000000000
+      internalID: -2837594628276128399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santelmo-hit_1
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 5760
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3911ba7ba0454f7a0800000000000000
+      internalID: -6344353570050338413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santelmo-hit_2
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 5760
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e676049ebe4ee70800000000000000
+      internalID: 9143692530509377060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santelmo-hit_3
+      rect:
+        serializedVersion: 2
+        x: 5760
+        y: 5760
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59f02ed23c222c7f0800000000000000
+      internalID: -593873979175727211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santelmo-hit_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3840
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e21ba57cc087360800000000000000
+      internalID: 7167492857319730735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santelmo-hit_5
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 3840
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85029a0a6cdbb1fa0800000000000000
+      internalID: -5828856631904362408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santelmo-hit_6
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 3840
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9c29e8bc91668730800000000000000
+      internalID: 4000992644710345884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santelmo-hit_7
+      rect:
+        serializedVersion: 2
+        x: 5760
+        y: 3840
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50a546f2721fdea60800000000000000
+      internalID: 7705079688101911045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santelmo-hit_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1920
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d12a110a6f536d8b0800000000000000
+      internalID: -5127851792350993891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santelmo-hit_9
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1920
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 136178a371520c440800000000000000
+      internalID: 4954000371803952689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santelmo-hit_10
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 1920
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 435ad562657b749f0800000000000000
+      internalID: -484216854280297164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santelmo-hit_11
+      rect:
+        serializedVersion: 2
+        x: 5760
+        y: 1920
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8d36ea3fdd057d20800000000000000
+      internalID: 3275539556398939533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santelmo-hit_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 503f0b155180532c0800000000000000
+      internalID: -4452643768927980795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santelmo-hit_13
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 0
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba32459b977d36c70800000000000000
+      internalID: 8963244601197732779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santelmo-hit_14
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 0
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aa4756d9040898b0800000000000000
+      internalID: -5145358133973529946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santelmo-hit_15
+      rect:
+        serializedVersion: 2
+        x: 5760
+        y: 0
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc22cf1175cf4c150800000000000000
+      internalID: 5892111663401542347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e5ee17622aaf11f44b31d4a2afe063d2
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":4.0},"gridSpriteSize":{"x":1920.0,"y":1920.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      santelmo-hit_0: -2837594628276128399
+      santelmo-hit_1: -6344353570050338413
+      santelmo-hit_10: -484216854280297164
+      santelmo-hit_11: 3275539556398939533
+      santelmo-hit_12: -4452643768927980795
+      santelmo-hit_13: 8963244601197732779
+      santelmo-hit_14: -5145358133973529946
+      santelmo-hit_15: 5892111663401542347
+      santelmo-hit_2: 9143692530509377060
+      santelmo-hit_3: -593873979175727211
+      santelmo-hit_4: 7167492857319730735
+      santelmo-hit_5: -5828856631904362408
+      santelmo-hit_6: 4000992644710345884
+      santelmo-hit_7: 7705079688101911045
+      santelmo-hit_8: -5127851792350993891
+      santelmo-hit_9: 4954000371803952689
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,496 @@
+fileFormatVersion: 2
+guid: a1d510e09e7746d4189cbfd23e6e4097
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5289493104146375752
+    second: zigvy-death_0
+  - first:
+      213: -2015316881228593766
+    second: zigvy-death_1
+  - first:
+      213: 8099951048842277982
+    second: zigvy-death_2
+  - first:
+      213: -3279231547515019430
+    second: zigvy-death_3
+  - first:
+      213: -3183855316208735453
+    second: zigvy-death_4
+  - first:
+      213: 7339222923344435929
+    second: zigvy-death_5
+  - first:
+      213: 7151423757639857214
+    second: zigvy-death_6
+  - first:
+      213: -493930043549007107
+    second: zigvy-death_7
+  - first:
+      213: -6018940522605459909
+    second: zigvy-death_8
+  - first:
+      213: -7750134966331203877
+    second: zigvy-death_9
+  - first:
+      213: 11746520918520833
+    second: zigvy-death_10
+  - first:
+      213: -6691683896140291138
+    second: zigvy-death_11
+  - first:
+      213: -5634393612935949430
+    second: zigvy-death_12
+  - first:
+      213: 7871565542480623085
+    second: zigvy-death_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: zigvy-death_0
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 1988
+        width: 484
+        height: 277
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bb1a75fb02f796b0800000000000000
+      internalID: -5289493104146375752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zigvy-death_1
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 1998
+        width: 462
+        height: 260
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a95858069f72804e0800000000000000
+      internalID: -2015316881228593766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zigvy-death_2
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 1988
+        width: 471
+        height: 194
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e54fb44409ec86070800000000000000
+      internalID: 8099951048842277982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zigvy-death_3
+      rect:
+        serializedVersion: 2
+        x: 1861
+        y: 1977
+        width: 474
+        height: 123
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5fdc1a1844dd72d0800000000000000
+      internalID: -3279231547515019430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zigvy-death_4
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 1370
+        width: 502
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32ba32d657ca0d3d0800000000000000
+      internalID: -3183855316208735453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zigvy-death_5
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 1370
+        width: 502
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9da59592d582ad560800000000000000
+      internalID: 7339222923344435929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zigvy-death_6
+      rect:
+        serializedVersion: 2
+        x: 1253
+        y: 1370
+        width: 502
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e34b9688406fe3360800000000000000
+      internalID: 7151423757639857214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zigvy-death_7
+      rect:
+        serializedVersion: 2
+        x: 1860
+        y: 1370
+        width: 502
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df24e5a0e353529f0800000000000000
+      internalID: -493930043549007107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zigvy-death_8
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 763
+        width: 502
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b36c5e10c7d687ca0800000000000000
+      internalID: -6018940522605459909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zigvy-death_9
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 763
+        width: 502
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bde9e726f4df17490800000000000000
+      internalID: -7750134966331203877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zigvy-death_10
+      rect:
+        serializedVersion: 2
+        x: 1253
+        y: 763
+        width: 502
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 104f1b6066bb92000800000000000000
+      internalID: 11746520918520833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zigvy-death_11
+      rect:
+        serializedVersion: 2
+        x: 1860
+        y: 763
+        width: 502
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb32b5553fc5223a0800000000000000
+      internalID: -6691683896140291138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zigvy-death_12
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 156
+        width: 502
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8319308cdc9ec1b0800000000000000
+      internalID: -5634393612935949430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zigvy-death_13
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 156
+        width: 502
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de533c1d72b6d3d60800000000000000
+      internalID: 7871565542480623085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 61ce1a951a831974499e9e2cd65cf330
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":4.0},"gridSpriteSize":{"x":607.0,"y":607.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      zigvy-death_0: -5289493104146375752
+      zigvy-death_1: -2015316881228593766
+      zigvy-death_10: 11746520918520833
+      zigvy-death_11: -6691683896140291138
+      zigvy-death_12: -5634393612935949430
+      zigvy-death_13: 7871565542480623085
+      zigvy-death_2: 8099951048842277982
+      zigvy-death_3: -3279231547515019430
+      zigvy-death_4: -3183855316208735453
+      zigvy-death_5: 7339222923344435929
+      zigvy-death_6: 7151423757639857214
+      zigvy-death_7: -493930043549007107
+      zigvy-death_8: -6018940522605459909
+      zigvy-death_9: -7750134966331203877
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

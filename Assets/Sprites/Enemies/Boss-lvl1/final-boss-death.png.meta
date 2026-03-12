@@ -1,0 +1,494 @@
+fileFormatVersion: 2
+guid: f1c5774723fea2146b150c79e68a0144
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8993137402327220707
+    second: final-boss-death_0
+  - first:
+      213: -4745550759089570403
+    second: final-boss-death_1
+  - first:
+      213: 8844573693545736532
+    second: final-boss-death_2
+  - first:
+      213: 4717266707518765481
+    second: final-boss-death_3
+  - first:
+      213: -538621739798068919
+    second: final-boss-death_4
+  - first:
+      213: 1640069153236631819
+    second: final-boss-death_5
+  - first:
+      213: -5695215632484287392
+    second: final-boss-death_6
+  - first:
+      213: -7473324889755048879
+    second: final-boss-death_7
+  - first:
+      213: 1358331565642896877
+    second: final-boss-death_8
+  - first:
+      213: -164749777029949804
+    second: final-boss-death_9
+  - first:
+      213: -1122512557409545327
+    second: final-boss-death_10
+  - first:
+      213: -8894903562350278825
+    second: final-boss-death_11
+  - first:
+      213: -2251673582097275119
+    second: final-boss-death_12
+  - first:
+      213: -1119755381769945362
+    second: final-boss-death_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: final-boss-death_0
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 6228
+        width: 1202
+        height: 989
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1eb1062e25f13380800000000000000
+      internalID: -8993137402327220707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final-boss-death_1
+      rect:
+        serializedVersion: 2
+        x: 2169
+        y: 6229
+        width: 1345
+        height: 998
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9d71e44aba642eb0800000000000000
+      internalID: -4745550759089570403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final-boss-death_2
+      rect:
+        serializedVersion: 2
+        x: 4065
+        y: 6213
+        width: 1406
+        height: 1025
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 459ee89e9ec3eba70800000000000000
+      internalID: 8844573693545736532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final-boss-death_3
+      rect:
+        serializedVersion: 2
+        x: 6001
+        y: 6193
+        width: 1399
+        height: 1054
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a9be6cc319177140800000000000000
+      internalID: 4717266707518765481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final-boss-death_4
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 4266
+        width: 1355
+        height: 1073
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9418803a16e6688f0800000000000000
+      internalID: -538621739798068919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final-boss-death_5
+      rect:
+        serializedVersion: 2
+        x: 2279
+        y: 4255
+        width: 1216
+        height: 1122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b01ceb59432b2c610800000000000000
+      internalID: 1640069153236631819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final-boss-death_6
+      rect:
+        serializedVersion: 2
+        x: 4282
+        y: 4234
+        width: 990
+        height: 1143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06cb58a8e8786f0b0800000000000000
+      internalID: -5695215632484287392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final-boss-death_7
+      rect:
+        serializedVersion: 2
+        x: 6332
+        y: 4205
+        width: 713
+        height: 1172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 154a01fab9a694890800000000000000
+      internalID: -7473324889755048879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final-boss-death_8
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 2285
+        width: 589
+        height: 1172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de55859bc53c9d210800000000000000
+      internalID: 1358331565642896877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final-boss-death_9
+      rect:
+        serializedVersion: 2
+        x: 2419
+        y: 2296
+        width: 748
+        height: 1161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4961e4f53f0b6bdf0800000000000000
+      internalID: -164749777029949804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final-boss-death_10
+      rect:
+        serializedVersion: 2
+        x: 4194
+        y: 2294
+        width: 897
+        height: 1125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19350bfb6c80c60f0800000000000000
+      internalID: -1122512557409545327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final-boss-death_11
+      rect:
+        serializedVersion: 2
+        x: 6110
+        y: 2500
+        width: 963
+        height: 1001
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75741c65654fe8480800000000000000
+      internalID: -8894903562350278825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final-boss-death_12
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 542
+        width: 1077
+        height: 816
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 117e5f49ec270c0e0800000000000000
+      internalID: -2251673582097275119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final-boss-death_13
+      rect:
+        serializedVersion: 2
+        x: 2348
+        y: 474
+        width: 1146
+        height: 641
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eee354ab964d570f0800000000000000
+      internalID: -1119755381769945362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      final-boss-death_0: -8993137402327220707
+      final-boss-death_1: -4745550759089570403
+      final-boss-death_10: -1122512557409545327
+      final-boss-death_11: -8894903562350278825
+      final-boss-death_12: -2251673582097275119
+      final-boss-death_13: -1119755381769945362
+      final-boss-death_2: 8844573693545736532
+      final-boss-death_3: 4717266707518765481
+      final-boss-death_4: -538621739798068919
+      final-boss-death_5: 1640069153236631819
+      final-boss-death_6: -5695215632484287392
+      final-boss-death_7: -7473324889755048879
+      final-boss-death_8: 1358331565642896877
+      final-boss-death_9: -164749777029949804
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

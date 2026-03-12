@@ -1,0 +1,546 @@
+fileFormatVersion: 2
+guid: 9ced172caeec8ec4a9104ced1b4eaf06
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3947180104290288458
+    second: wasp-hit_0
+  - first:
+      213: 75957856192186585
+    second: wasp-hit_1
+  - first:
+      213: -2524526859484822944
+    second: wasp-hit_2
+  - first:
+      213: 7483142744446900490
+    second: wasp-hit_3
+  - first:
+      213: -7122142889708954363
+    second: wasp-hit_4
+  - first:
+      213: 4898022154359921264
+    second: wasp-hit_5
+  - first:
+      213: 8277666973435437189
+    second: wasp-hit_6
+  - first:
+      213: -2805780422665002022
+    second: wasp-hit_7
+  - first:
+      213: -2909407016018507969
+    second: wasp-hit_8
+  - first:
+      213: 3180803950493102137
+    second: wasp-hit_9
+  - first:
+      213: 6311185829197989006
+    second: wasp-hit_10
+  - first:
+      213: -1612044298779655176
+    second: wasp-hit_11
+  - first:
+      213: -8795984105549054690
+    second: wasp-hit_12
+  - first:
+      213: 6653162575592880997
+    second: wasp-hit_13
+  - first:
+      213: -4504270371218447044
+    second: wasp-hit_14
+  - first:
+      213: 7230268714421059990
+    second: wasp-hit_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: wasp-hit_0
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 6284
+        width: 1061
+        height: 1010
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4346bc446337c630800000000000000
+      internalID: 3947180104290288458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wasp-hit_1
+      rect:
+        serializedVersion: 2
+        x: 2369
+        y: 6291
+        width: 1061
+        height: 1010
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d84c3c844bdd0100800000000000000
+      internalID: 75957856192186585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wasp-hit_2
+      rect:
+        serializedVersion: 2
+        x: 4298
+        y: 6297
+        width: 1061
+        height: 1010
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0628972623417fcd0800000000000000
+      internalID: -2524526859484822944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wasp-hit_3
+      rect:
+        serializedVersion: 2
+        x: 6228
+        y: 6303
+        width: 1061
+        height: 1010
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a099c4ebda679d760800000000000000
+      internalID: 7483142744446900490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wasp-hit_4
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 4389
+        width: 1058
+        height: 1010
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50dd25bc6c0192d90800000000000000
+      internalID: -7122142889708954363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wasp-hit_5
+      rect:
+        serializedVersion: 2
+        x: 2405
+        y: 4389
+        width: 1061
+        height: 1010
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07add94d23549f340800000000000000
+      internalID: 4898022154359921264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wasp-hit_6
+      rect:
+        serializedVersion: 2
+        x: 4331
+        y: 4389
+        width: 1061
+        height: 1010
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5802a90614e20e270800000000000000
+      internalID: 8277666973435437189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wasp-hit_7
+      rect:
+        serializedVersion: 2
+        x: 6249
+        y: 4389
+        width: 1061
+        height: 1010
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad3ae4d329ddf09d0800000000000000
+      internalID: -2805780422665002022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wasp-hit_8
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 2463
+        width: 1061
+        height: 1010
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f37003fcbb5bf97d0800000000000000
+      internalID: -2909407016018507969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wasp-hit_9
+      rect:
+        serializedVersion: 2
+        x: 2425
+        y: 2457
+        width: 1061
+        height: 1010
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 930fc41275c742c20800000000000000
+      internalID: 3180803950493102137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wasp-hit_10
+      rect:
+        serializedVersion: 2
+        x: 4358
+        y: 2451
+        width: 1061
+        height: 1010
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8443d4d216d59750800000000000000
+      internalID: 6311185829197989006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wasp-hit_11
+      rect:
+        serializedVersion: 2
+        x: 6289
+        y: 2444
+        width: 1060
+        height: 1010
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f38b01504ed0a9e0800000000000000
+      internalID: -1612044298779655176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wasp-hit_12
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 524
+        width: 1061
+        height: 1010
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1d34c22f036ee580800000000000000
+      internalID: -8795984105549054690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wasp-hit_13
+      rect:
+        serializedVersion: 2
+        x: 2411
+        y: 524
+        width: 1061
+        height: 1010
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56bf22fcc18c45c50800000000000000
+      internalID: 6653162575592880997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wasp-hit_14
+      rect:
+        serializedVersion: 2
+        x: 4314
+        y: 524
+        width: 1061
+        height: 1010
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c35253746fd9d71c0800000000000000
+      internalID: -4504270371218447044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wasp-hit_15
+      rect:
+        serializedVersion: 2
+        x: 6217
+        y: 524
+        width: 1060
+        height: 1010
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69100b19613175460800000000000000
+      internalID: 7230268714421059990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      wasp-hit_0: 3947180104290288458
+      wasp-hit_1: 75957856192186585
+      wasp-hit_10: 6311185829197989006
+      wasp-hit_11: -1612044298779655176
+      wasp-hit_12: -8795984105549054690
+      wasp-hit_13: 6653162575592880997
+      wasp-hit_14: -4504270371218447044
+      wasp-hit_15: 7230268714421059990
+      wasp-hit_2: -2524526859484822944
+      wasp-hit_3: 7483142744446900490
+      wasp-hit_4: -7122142889708954363
+      wasp-hit_5: 4898022154359921264
+      wasp-hit_6: 8277666973435437189
+      wasp-hit_7: -2805780422665002022
+      wasp-hit_8: -2909407016018507969
+      wasp-hit_9: 3180803950493102137
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

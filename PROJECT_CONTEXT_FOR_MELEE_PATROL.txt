@@ -1,0 +1,42 @@
+=== COPY-PASTE PROMPT FOR CHATGPT (Melee Enemy Patrol) ===
+
+Project: ZigvyAdventure — 2D Unity game (C#), URP 2D.
+
+--- WHAT'S DONE SO FAR ---
+
+• Player
+  - PlayerMovement2D: horizontal move, jump, double jump (maxJumps = 2). Ground check via Transform + radius + LayerMask; Rigidbody2D movement in FixedUpdate. FacingDirection (1 / -1) for scale flip. Jump() is public for mobile; jump request consumed once in FixedUpdate with a 0.2s cooldown to avoid double jump from one tap.
+  - PlayerAnimatorBridge: bridges movement (grounded, speed, DoubleJumping, JumpsLeft) to Animator.
+  - PlayerFire2D, PlayerShooter2D, Projectile2D: firing and projectiles.
+
+• Camera (CameraFollow2D)
+  - Follows a target with optional offset and smoothing (smoothTime).
+  - Look-ahead: optional PlayerMovement2D reference + lookAheadDistance; when moving right the player is on the left of the screen, when moving left on the right (camera leads in movement direction).
+  - Bounds so the camera never shows outside the play area:
+    - boundsFromObject: parent Transform; uses combined bounds of all Renderers (and optionally Collider2Ds) in hierarchy (for multiple backgrounds in one object).
+    - boundsFromRenderer: single Renderer (e.g. one background SpriteRenderer).
+    - boundsFromCollider: single Collider2D.
+    - useManualBounds + boundsMinX/MaxX/MinY/MaxY as fallback.
+  - Script uses Camera.orthographicSize and aspect to clamp camera center so the viewport stays inside the chosen bounds.
+
+• Parallax
+  - ParallaxController: references camera Transform, drives ParallaxLayer[] with camera delta each LateUpdate.
+  - ParallaxLayer: SpriteRenderer-based; parallaxFactor; optional infinite horizontal looping with left/right tile children.
+
+• Mobile input
+  - MobileInput: holds reference to PlayerMovement2D; SetMove(x), JumpPressed(), FirePressed(), SetFireHeld(bool). Update() calls player.SetMoveInput(moveX) and handles fire repeat.
+  - MobileMoveButton: IPointerDown/Up/Exit; direction -1 or 1; calls input.SetMove(direction) / SetMove(0).
+  - MobileJumpButton: IPointerDownHandler; calls input.JumpPressed() once per press. BtnJump in Canvas prefab uses this (not MobileMoveButton).
+  - MobileFireButton for fire.
+
+• Jump button fix
+  - BtnJump had MobileMoveButton (direction 0) and broken Button onClick; it now has MobileJumpButton so jump triggers on press. User must assign MobileJumpButton.input → MobileInput and MobileInput.player → Player. Jump request cooldown in PlayerMovement2D prevents one tap from triggering two jumps.
+
+• Enemies
+  - Folder structure exists: Assets/Scripts/Enemies/Melee, Ranged, Boss_Kapre. No melee patrol logic implemented yet.
+
+--- WHAT I WANT NOW ---
+
+Implement melee enemy patrol: a melee enemy that patrols between points or in a range (e.g. left/right), and when the player is in range it stops patrolling and attacks (melee). Prefer reusing existing patterns (Rigidbody2D or Transform movement, LayerMask for ground/player detection) and C# style consistent with the project. If no melee enemy script exists yet, create one and add patrol + detection + attack behavior.
+
+=== END PROMPT ===
