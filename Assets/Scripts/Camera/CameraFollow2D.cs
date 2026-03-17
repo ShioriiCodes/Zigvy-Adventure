@@ -90,6 +90,14 @@ public class CameraFollow2D : MonoBehaviour
             return;
         }
 
+        if (stageManagerForBounds != null && stageManagerForBounds.GetBoundsForStage(0, out combined))
+        {
+            GetCameraCenterLimits(combined, out minX, out maxX, out minY, out maxY);
+            pos.x = Mathf.Clamp(pos.x, minX, maxX);
+            pos.y = Mathf.Clamp(pos.y, minY, maxY);
+            return;
+        }
+
         if (boundsFromObject != null && GetCombinedBoundsFromObject(boundsFromObject, boundsObjectIncludeColliders, out combined))
         {
             GetCameraCenterLimits(combined, out minX, out maxX, out minY, out maxY);

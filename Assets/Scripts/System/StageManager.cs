@@ -75,12 +75,39 @@ public class StageManager : MonoBehaviour
         {
             Collider2D c = stageBoundsByIndex[i];
             if (c == null) continue;
+            if (!c.enabled) continue;
             Bounds b = c.bounds;
             if (b.size.sqrMagnitude < 0.0001f) continue;
             if (!hasAny) { combined = b; hasAny = true; }
             else combined.Encapsulate(b);
         }
+        // Fallback: if no bounds (e.g. stage 0 collider missing or disabled), use first valid stage collider so camera still has limits
+        if (!hasAny)
+        {
+            for (int i = 0; i < stageBoundsByIndex.Length; i++)
+            {
+                Collider2D c = stageBoundsByIndex[i];
+                if (c == null || !c.enabled) continue;
+                Bounds b = c.bounds;
+                if (b.size.sqrMagnitude < 0.0001f) continue;
+                combined = b;
+                return true;
+            }
+        }
         return hasAny;
+    }
+
+    /// <summary>Returns bounds for a single stage (e.g. 0 = stage 1). Used by camera when combined bounds fail.</summary>
+    public bool GetBoundsForStage(int stageIndex, out Bounds bounds)
+    {
+        bounds = default;
+        if (stageBoundsByIndex == null || stageIndex < 0 || stageIndex >= stageBoundsByIndex.Length) return false;
+        Collider2D c = stageBoundsByIndex[stageIndex];
+        if (c == null || !c.enabled) return false;
+        Bounds b = c.bounds;
+        if (b.size.sqrMagnitude < 0.0001f) return false;
+        bounds = b;
+        return true;
     }
 
     private void ActivatePortal()

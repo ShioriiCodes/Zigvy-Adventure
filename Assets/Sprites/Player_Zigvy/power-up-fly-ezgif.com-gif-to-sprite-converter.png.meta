@@ -1,55 +1,55 @@
 fileFormatVersion: 2
-guid: 4538055c21138db499fca507f497b7b4
+guid: f0f39271501abd742a2739e667c1b4d2
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -1904634137399827518
-    second: final-boss-idle-ezgif.com-gif-to-sprite-converter_0
+      213: -5854199038668547429
+    second: power-up-fly-ezgif.com-gif-to-sprite-converter_0
   - first:
-      213: 2853490145043493987
-    second: final-boss-idle-ezgif.com-gif-to-sprite-converter_1
+      213: 8501646568229859135
+    second: power-up-fly-ezgif.com-gif-to-sprite-converter_1
   - first:
-      213: -8323728957629076593
-    second: final-boss-idle-ezgif.com-gif-to-sprite-converter_2
+      213: 8536392639914208083
+    second: power-up-fly-ezgif.com-gif-to-sprite-converter_2
   - first:
-      213: 8367791496613010892
-    second: final-boss-idle-ezgif.com-gif-to-sprite-converter_3
+      213: 9026327808883154885
+    second: power-up-fly-ezgif.com-gif-to-sprite-converter_3
   - first:
-      213: -7871007916578249772
-    second: final-boss-idle-ezgif.com-gif-to-sprite-converter_4
+      213: -4383832885581218079
+    second: power-up-fly-ezgif.com-gif-to-sprite-converter_4
   - first:
-      213: -7325698257407971601
-    second: final-boss-idle-ezgif.com-gif-to-sprite-converter_5
+      213: -8123553005493822849
+    second: power-up-fly-ezgif.com-gif-to-sprite-converter_5
   - first:
-      213: 3661001386230564020
-    second: final-boss-idle-ezgif.com-gif-to-sprite-converter_6
+      213: -6773329111564557847
+    second: power-up-fly-ezgif.com-gif-to-sprite-converter_6
   - first:
-      213: 7850243353652835330
-    second: final-boss-idle-ezgif.com-gif-to-sprite-converter_7
+      213: 2507301589245949312
+    second: power-up-fly-ezgif.com-gif-to-sprite-converter_7
   - first:
-      213: 7159635449214629338
-    second: final-boss-idle-ezgif.com-gif-to-sprite-converter_8
+      213: 4749825396799167289
+    second: power-up-fly-ezgif.com-gif-to-sprite-converter_8
   - first:
-      213: 2059093995609234474
-    second: final-boss-idle-ezgif.com-gif-to-sprite-converter_9
+      213: -1051418875622978334
+    second: power-up-fly-ezgif.com-gif-to-sprite-converter_9
   - first:
-      213: 6950913628024624103
-    second: final-boss-idle-ezgif.com-gif-to-sprite-converter_10
+      213: 1625039752502488724
+    second: power-up-fly-ezgif.com-gif-to-sprite-converter_10
   - first:
-      213: 6917953743927122086
-    second: final-boss-idle-ezgif.com-gif-to-sprite-converter_11
+      213: 2446171634153040881
+    second: power-up-fly-ezgif.com-gif-to-sprite-converter_11
   - first:
-      213: -1274413297222714001
-    second: final-boss-idle-ezgif.com-gif-to-sprite-converter_12
+      213: 6187044550887120169
+    second: power-up-fly-ezgif.com-gif-to-sprite-converter_12
   - first:
-      213: 953543642903059485
-    second: final-boss-idle-ezgif.com-gif-to-sprite-converter_13
+      213: 5193929007742894918
+    second: power-up-fly-ezgif.com-gif-to-sprite-converter_13
   - first:
-      213: 8764009162454041864
-    second: final-boss-idle-ezgif.com-gif-to-sprite-converter_14
+      213: 906759631369583011
+    second: power-up-fly-ezgif.com-gif-to-sprite-converter_14
   - first:
-      213: -5028836740592987636
-    second: final-boss-idle-ezgif.com-gif-to-sprite-converter_15
+      213: 4614313973901913569
+    second: power-up-fly-ezgif.com-gif-to-sprite-converter_15
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -158,13 +158,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: final-boss-idle-ezgif.com-gif-to-sprite-converter_0
+      name: power-up-fly-ezgif.com-gif-to-sprite-converter_0
       rect:
         serializedVersion: 2
-        x: 351
-        y: 6229
-        width: 1202
-        height: 989
+        x: 269
+        y: 6189
+        width: 1362
+        height: 1084
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -173,20 +173,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 2c3633dd7516195e0800000000000000
-      internalID: -1904634137399827518
+      spriteID: b9a5abfbdf4b1cea0800000000000000
+      internalID: -5854199038668547429
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: final-boss-idle-ezgif.com-gif-to-sprite-converter_1
+      name: power-up-fly-ezgif.com-gif-to-sprite-converter_1
       rect:
         serializedVersion: 2
-        x: 2227
-        y: 6236
-        width: 1297
-        height: 987
+        x: 2179
+        y: 6193
+        width: 1372
+        height: 1103
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -195,20 +195,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 36435612b22a99720800000000000000
-      internalID: 2853490145043493987
+      spriteID: f3f6249928aebf570800000000000000
+      internalID: 8501646568229859135
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: final-boss-idle-ezgif.com-gif-to-sprite-converter_2
+      name: power-up-fly-ezgif.com-gif-to-sprite-converter_2
       rect:
         serializedVersion: 2
-        x: 4117
-        y: 6246
-        width: 1345
-        height: 999
+        x: 4100
+        y: 6185
+        width: 1371
+        height: 1133
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -217,20 +217,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f8be2e13d9c2c7c80800000000000000
-      internalID: -8323728957629076593
+      spriteID: 35b6855d0eb577670800000000000000
+      internalID: 8536392639914208083
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: final-boss-idle-ezgif.com-gif-to-sprite-converter_3
+      name: power-up-fly-ezgif.com-gif-to-sprite-converter_3
       rect:
         serializedVersion: 2
-        x: 6017
-        y: 6243
-        width: 1387
-        height: 999
+        x: 6030
+        y: 6179
+        width: 1362
+        height: 1158
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -239,20 +239,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ccd172e180e502470800000000000000
-      internalID: 8367791496613010892
+      spriteID: 5cfd5b29155f34d70800000000000000
+      internalID: 9026327808883154885
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: final-boss-idle-ezgif.com-gif-to-sprite-converter_4
+      name: power-up-fly-ezgif.com-gif-to-sprite-converter_4
       rect:
         serializedVersion: 2
-        x: 253
-        y: 4314
-        width: 1404
-        height: 1025
+        x: 271
+        y: 4247
+        width: 1390
+        height: 1172
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -261,20 +261,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4d3e014900094c290800000000000000
-      internalID: -7871007916578249772
+      spriteID: 1ee7144973f7923c0800000000000000
+      internalID: -4383832885581218079
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: final-boss-idle-ezgif.com-gif-to-sprite-converter_5
+      name: power-up-fly-ezgif.com-gif-to-sprite-converter_5
       rect:
         serializedVersion: 2
-        x: 2177
-        y: 4320
-        width: 1411
-        height: 1024
+        x: 2201
+        y: 4181
+        width: 1355
+        height: 1217
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -283,20 +283,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: feeef738f34e55a90800000000000000
-      internalID: -7325698257407971601
+      spriteID: f7adb79f497534f80800000000000000
+      internalID: -8123553005493822849
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: final-boss-idle-ezgif.com-gif-to-sprite-converter_6
+      name: power-up-fly-ezgif.com-gif-to-sprite-converter_6
       rect:
         serializedVersion: 2
-        x: 4109
-        y: 4301
-        width: 1399
-        height: 1055
+        x: 4168
+        y: 4171
+        width: 1303
+        height: 1193
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -305,20 +305,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4b44c7c2d5d7ec230800000000000000
-      internalID: 3661001386230564020
+      spriteID: 9e1e1664f0d4002a0800000000000000
+      internalID: -6773329111564557847
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: final-boss-idle-ezgif.com-gif-to-sprite-converter_7
+      name: power-up-fly-ezgif.com-gif-to-sprite-converter_7
       rect:
         serializedVersion: 2
-        x: 6042
-        y: 4302
-        width: 1386
-        height: 1055
+        x: 6119
+        y: 4177
+        width: 1272
+        height: 1217
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -327,20 +327,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 20439dedcbaa1fc60800000000000000
-      internalID: 7850243353652835330
+      spriteID: 085f6cbd289bbc220800000000000000
+      internalID: 2507301589245949312
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: final-boss-idle-ezgif.com-gif-to-sprite-converter_8
+      name: power-up-fly-ezgif.com-gif-to-sprite-converter_8
       rect:
         serializedVersion: 2
-        x: 303
-        y: 2383
-        width: 1353
-        height: 1072
+        x: 372
+        y: 2258
+        width: 1259
+        height: 1250
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -349,20 +349,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ad57bb7f1822c5360800000000000000
-      internalID: 7159635449214629338
+      spriteID: 93bd7516805cae140800000000000000
+      internalID: 4749825396799167289
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: final-boss-idle-ezgif.com-gif-to-sprite-converter_9
+      name: power-up-fly-ezgif.com-gif-to-sprite-converter_9
       rect:
         serializedVersion: 2
-        x: 2202
-        y: 2382
-        width: 1386
-        height: 1055
+        x: 2279
+        y: 2257
+        width: 1272
+        height: 1217
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -371,20 +371,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a2c9d67541f539c10800000000000000
-      internalID: 2059093995609234474
+      spriteID: 2ec0a507a1c9861f0800000000000000
+      internalID: -1051418875622978334
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: final-boss-idle-ezgif.com-gif-to-sprite-converter_10
+      name: power-up-fly-ezgif.com-gif-to-sprite-converter_10
       rect:
         serializedVersion: 2
-        x: 4109
-        y: 2381
-        width: 1399
-        height: 1055
+        x: 4168
+        y: 2251
+        width: 1303
+        height: 1193
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -393,20 +393,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 7e354defd1b967060800000000000000
-      internalID: 6950913628024624103
+      spriteID: 49eacc98b0d4d8610800000000000000
+      internalID: 1625039752502488724
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: final-boss-idle-ezgif.com-gif-to-sprite-converter_11
+      name: power-up-fly-ezgif.com-gif-to-sprite-converter_11
       rect:
         serializedVersion: 2
-        x: 6017
-        y: 2400
-        width: 1411
-        height: 1024
+        x: 6041
+        y: 2261
+        width: 1355
+        height: 1217
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -415,20 +415,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 6a81c57f642810060800000000000000
-      internalID: 6917953743927122086
+      spriteID: 1fb2451142c82f120800000000000000
+      internalID: 2446171634153040881
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: final-boss-idle-ezgif.com-gif-to-sprite-converter_12
+      name: power-up-fly-ezgif.com-gif-to-sprite-converter_12
       rect:
         serializedVersion: 2
-        x: 253
-        y: 474
-        width: 1404
-        height: 1025
+        x: 271
+        y: 407
+        width: 1390
+        height: 1172
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -437,20 +437,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f6d710abbdf505ee0800000000000000
-      internalID: -1274413297222714001
+      spriteID: 92d94291d3cccd550800000000000000
+      internalID: 6187044550887120169
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: final-boss-idle-ezgif.com-gif-to-sprite-converter_13
+      name: power-up-fly-ezgif.com-gif-to-sprite-converter_13
       rect:
         serializedVersion: 2
-        x: 2177
-        y: 483
-        width: 1387
-        height: 999
+        x: 2190
+        y: 419
+        width: 1362
+        height: 1158
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -459,20 +459,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d1c911124eaab3d00800000000000000
-      internalID: 953543642903059485
+      spriteID: 643cc17f9ea841840800000000000000
+      internalID: 5193929007742894918
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: final-boss-idle-ezgif.com-gif-to-sprite-converter_14
+      name: power-up-fly-ezgif.com-gif-to-sprite-converter_14
       rect:
         serializedVersion: 2
-        x: 4117
-        y: 486
-        width: 1345
-        height: 999
+        x: 4100
+        y: 425
+        width: 1371
+        height: 1133
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -481,20 +481,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 805875846e300a970800000000000000
-      internalID: 8764009162454041864
+      spriteID: 3a9b27c9415759c00800000000000000
+      internalID: 906759631369583011
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: final-boss-idle-ezgif.com-gif-to-sprite-converter_15
+      name: power-up-fly-ezgif.com-gif-to-sprite-converter_15
       rect:
         serializedVersion: 2
-        x: 6067
-        y: 476
-        width: 1297
-        height: 987
+        x: 6019
+        y: 433
+        width: 1372
+        height: 1103
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -503,8 +503,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: c02958bd0abf53ab0800000000000000
-      internalID: -5028836740592987636
+      spriteID: 1ed6b809c16590040800000000000000
+      internalID: 4614313973901913569
       vertices: []
       indices: 
       edges: []
@@ -523,22 +523,22 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      final-boss-idle-ezgif.com-gif-to-sprite-converter_0: -1904634137399827518
-      final-boss-idle-ezgif.com-gif-to-sprite-converter_1: 2853490145043493987
-      final-boss-idle-ezgif.com-gif-to-sprite-converter_10: 6950913628024624103
-      final-boss-idle-ezgif.com-gif-to-sprite-converter_11: 6917953743927122086
-      final-boss-idle-ezgif.com-gif-to-sprite-converter_12: -1274413297222714001
-      final-boss-idle-ezgif.com-gif-to-sprite-converter_13: 953543642903059485
-      final-boss-idle-ezgif.com-gif-to-sprite-converter_14: 8764009162454041864
-      final-boss-idle-ezgif.com-gif-to-sprite-converter_15: -5028836740592987636
-      final-boss-idle-ezgif.com-gif-to-sprite-converter_2: -8323728957629076593
-      final-boss-idle-ezgif.com-gif-to-sprite-converter_3: 8367791496613010892
-      final-boss-idle-ezgif.com-gif-to-sprite-converter_4: -7871007916578249772
-      final-boss-idle-ezgif.com-gif-to-sprite-converter_5: -7325698257407971601
-      final-boss-idle-ezgif.com-gif-to-sprite-converter_6: 3661001386230564020
-      final-boss-idle-ezgif.com-gif-to-sprite-converter_7: 7850243353652835330
-      final-boss-idle-ezgif.com-gif-to-sprite-converter_8: 7159635449214629338
-      final-boss-idle-ezgif.com-gif-to-sprite-converter_9: 2059093995609234474
+      power-up-fly-ezgif.com-gif-to-sprite-converter_0: -5854199038668547429
+      power-up-fly-ezgif.com-gif-to-sprite-converter_1: 8501646568229859135
+      power-up-fly-ezgif.com-gif-to-sprite-converter_10: 1625039752502488724
+      power-up-fly-ezgif.com-gif-to-sprite-converter_11: 2446171634153040881
+      power-up-fly-ezgif.com-gif-to-sprite-converter_12: 6187044550887120169
+      power-up-fly-ezgif.com-gif-to-sprite-converter_13: 5193929007742894918
+      power-up-fly-ezgif.com-gif-to-sprite-converter_14: 906759631369583011
+      power-up-fly-ezgif.com-gif-to-sprite-converter_15: 4614313973901913569
+      power-up-fly-ezgif.com-gif-to-sprite-converter_2: 8536392639914208083
+      power-up-fly-ezgif.com-gif-to-sprite-converter_3: 9026327808883154885
+      power-up-fly-ezgif.com-gif-to-sprite-converter_4: -4383832885581218079
+      power-up-fly-ezgif.com-gif-to-sprite-converter_5: -8123553005493822849
+      power-up-fly-ezgif.com-gif-to-sprite-converter_6: -6773329111564557847
+      power-up-fly-ezgif.com-gif-to-sprite-converter_7: 2507301589245949312
+      power-up-fly-ezgif.com-gif-to-sprite-converter_8: 4749825396799167289
+      power-up-fly-ezgif.com-gif-to-sprite-converter_9: -1051418875622978334
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -1,0 +1,546 @@
+fileFormatVersion: 2
+guid: e81ef41bafd03a54d8099419d86c27aa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4737804129474882667
+    second: zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_0
+  - first:
+      213: 5537933914463765947
+    second: zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_1
+  - first:
+      213: -600859445907850054
+    second: zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_2
+  - first:
+      213: -7242039187962786674
+    second: zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_3
+  - first:
+      213: -4882663990629002226
+    second: zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_4
+  - first:
+      213: 3625878298145646751
+    second: zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_5
+  - first:
+      213: -6507987358898874167
+    second: zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_6
+  - first:
+      213: -8129838830733988277
+    second: zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_7
+  - first:
+      213: 7461175087804569634
+    second: zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_8
+  - first:
+      213: 5084730199180338647
+    second: zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_9
+  - first:
+      213: -8509313362332750743
+    second: zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_10
+  - first:
+      213: -8384134214765612087
+    second: zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_11
+  - first:
+      213: -8586549080703017332
+    second: zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_12
+  - first:
+      213: 4535755338203024325
+    second: zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_13
+  - first:
+      213: 4633979273600707518
+    second: zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_14
+  - first:
+      213: -8082798376867136347
+    second: zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_0
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 6375
+        width: 1534
+        height: 689
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59355470f30ff3eb0800000000000000
+      internalID: -4737804129474882667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_1
+      rect:
+        serializedVersion: 2
+        x: 2091
+        y: 6375
+        width: 1546
+        height: 716
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb58331dd81badc40800000000000000
+      internalID: 5537933914463765947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_2
+      rect:
+        serializedVersion: 2
+        x: 4017
+        y: 6370
+        width: 1534
+        height: 722
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abc79b6748159a7f0800000000000000
+      internalID: -600859445907850054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_3
+      rect:
+        serializedVersion: 2
+        x: 5931
+        y: 6375
+        width: 1541
+        height: 709
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8c05008abb1f7b90800000000000000
+      internalID: -7242039187962786674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_4
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 4464
+        width: 1567
+        height: 707
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0497f058fa4d3cb0800000000000000
+      internalID: -4882663990629002226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_5
+      rect:
+        serializedVersion: 2
+        x: 2091
+        y: 4459
+        width: 1541
+        height: 705
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f98e4c7f915b15230800000000000000
+      internalID: 3625878298145646751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_6
+      rect:
+        serializedVersion: 2
+        x: 4017
+        y: 4450
+        width: 1534
+        height: 722
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c899165afbfea5a0800000000000000
+      internalID: -6507987358898874167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_7
+      rect:
+        serializedVersion: 2
+        x: 5881
+        y: 4455
+        width: 1596
+        height: 716
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4e6cec38a20d2f80800000000000000
+      internalID: -8129838830733988277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_8
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 2535
+        width: 1534
+        height: 689
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 228d59b163b6b8760800000000000000
+      internalID: 7461175087804569634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_9
+      rect:
+        serializedVersion: 2
+        x: 2091
+        y: 2535
+        width: 1546
+        height: 716
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d568d41d27909640800000000000000
+      internalID: 5084730199180338647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_10
+      rect:
+        serializedVersion: 2
+        x: 4017
+        y: 2530
+        width: 1534
+        height: 722
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96cebabc498d8e980800000000000000
+      internalID: -8509313362332750743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_11
+      rect:
+        serializedVersion: 2
+        x: 5931
+        y: 2535
+        width: 1541
+        height: 709
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c372bb4a5295ab80800000000000000
+      internalID: -8384134214765612087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_12
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 624
+        width: 1567
+        height: 707
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8e5d36ca1376d880800000000000000
+      internalID: -8586549080703017332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_13
+      rect:
+        serializedVersion: 2
+        x: 2091
+        y: 619
+        width: 1541
+        height: 705
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cb4ca9d27d32fe30800000000000000
+      internalID: 4535755338203024325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_14
+      rect:
+        serializedVersion: 2
+        x: 4017
+        y: 610
+        width: 1534
+        height: 722
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebb2e73f8933f4040800000000000000
+      internalID: 4633979273600707518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_15
+      rect:
+        serializedVersion: 2
+        x: 5881
+        y: 615
+        width: 1596
+        height: 716
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5acfab363b124df80800000000000000
+      internalID: -8082798376867136347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_0: -4737804129474882667
+      zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_1: 5537933914463765947
+      zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_10: -8509313362332750743
+      zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_11: -8384134214765612087
+      zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_12: -8586549080703017332
+      zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_13: 4535755338203024325
+      zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_14: 4633979273600707518
+      zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_15: -8082798376867136347
+      zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_2: -600859445907850054
+      zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_3: -7242039187962786674
+      zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_4: -4882663990629002226
+      zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_5: 3625878298145646751
+      zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_6: -6507987358898874167
+      zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_7: -8129838830733988277
+      zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_8: 7461175087804569634
+      zigvy-extra-power-power-up-ezgif.com-gif-to-sprite-converter_9: 5084730199180338647
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

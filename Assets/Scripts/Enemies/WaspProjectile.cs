@@ -80,13 +80,14 @@ public class WaspProjectile : MonoBehaviour
     {
         if (!faceDirectionOfTravel) return;
 
-        // Rotate to point at the player (e.g. 45° down, or any angle) — velocity is already toward player
-        float angleDeg = Mathf.Atan2(dir.y, dir.x) * Mathf.Rad2Deg + spriteRotationOffset;
+        // Assume the sprite artwork points LEFT by default.
+        // We rotate around so that:
+        // - moving left  (dir.x < 0)  => sprite points left
+        // - moving right (dir.x > 0)  => sprite points right
+        //
+        // Adding 180° converts Unity's 0°=right reference into 0°=left for the art.
+        float angleDeg = Mathf.Atan2(dir.y, dir.x) * Mathf.Rad2Deg + 180f + spriteRotationOffset;
         transform.rotation = Quaternion.Euler(0f, 0f, angleDeg);
-
-        // Flip sprite so the "front" faces the direction of travel (left vs right)
-        if (_sprite != null)
-            _sprite.flipX = dir.x < 0f;
     }
 
     private void Update()

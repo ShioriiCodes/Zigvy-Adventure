@@ -2,7 +2,8 @@ using UnityEngine;
 
 /// <summary>
 /// Passive floating spirit (Santelmo). Stays idle in place with optional bob/float.
-/// Only uses Idle and Hit animations (no Die animation); destroys self on death via OnDeath.
+/// Uses Idle, Hit, and optional Die animation. EnemyHealth2D triggers "Die"; use destroyAfterDeathSeconds
+/// or an Animation Event on the Die clip (DestroySelf) so the death animation plays before the object is removed.
 /// Requires EnemyHealth2D, ContactDamage2D, and EnemyDeathReporter.
 /// </summary>
 [RequireComponent(typeof(EnemyHealth2D))]
@@ -43,6 +44,7 @@ public class SantelmoIdleEnemy : MonoBehaviour
 
     private void Update()
     {
+        if (_health != null && _health.IsDead) return; // stop floating when dead so death animation is visible
         if (!useFloating) return;
 
         Vector3 p = transform.position;
@@ -52,6 +54,7 @@ public class SantelmoIdleEnemy : MonoBehaviour
 
     private void OnSantelmoDeath()
     {
-        Destroy(gameObject);
+        // Do not destroy here — let EnemyHealth2D handle it after the death animation
+        // (destroyAfterDeathSeconds or Animation Event on Die clip calling DestroySelf).
     }
 }

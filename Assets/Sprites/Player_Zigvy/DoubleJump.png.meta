@@ -191,12 +191,12 @@ TextureImporter:
       name: DoubleJump_0
       rect:
         serializedVersion: 2
-        x: 201
-        y: 2451
-        width: 504
-        height: 426
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 0
+        y: 2400
+        width: 800
+        height: 800
+      alignment: 9
+      pivot: {x: 0.68, y: 0.4}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -213,12 +213,12 @@ TextureImporter:
       name: DoubleJump_1
       rect:
         serializedVersion: 2
-        x: 1137
-        y: 2410
-        width: 367
-        height: 620
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 800
+        y: 2400
+        width: 800
+        height: 800
+      alignment: 9
+      pivot: {x: 0.68, y: 0.4}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -235,12 +235,12 @@ TextureImporter:
       name: DoubleJump_2
       rect:
         serializedVersion: 2
-        x: 2001
-        y: 2485
-        width: 300
-        height: 547
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 1600
+        y: 2400
+        width: 800
+        height: 800
+      alignment: 9
+      pivot: {x: 0.68, y: 0.4}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -257,12 +257,12 @@ TextureImporter:
       name: DoubleJump_3
       rect:
         serializedVersion: 2
-        x: 2730
-        y: 2632
-        width: 336
-        height: 506
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 2400
+        y: 2400
+        width: 800
+        height: 800
+      alignment: 9
+      pivot: {x: 0.68, y: 0.4}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -279,12 +279,12 @@ TextureImporter:
       name: DoubleJump_4
       rect:
         serializedVersion: 2
-        x: 1121
-        y: 1993
-        width: 431
-        height: 406
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 0
+        y: 1600
+        width: 800
+        height: 800
+      alignment: 9
+      pivot: {x: 0.68, y: 0.4}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -301,12 +301,12 @@ TextureImporter:
       name: DoubleJump_5
       rect:
         serializedVersion: 2
-        x: 2174
-        y: 2343
-        width: 28
-        height: 17
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 807
+        y: 1600
+        width: 800
+        height: 800
+      alignment: 9
+      pivot: {x: 0.68, y: 0.4}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -323,12 +323,12 @@ TextureImporter:
       name: DoubleJump_6
       rect:
         serializedVersion: 2
-        x: 2759
-        y: 2016
-        width: 335
-        height: 335
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 1600
+        y: 1600
+        width: 800
+        height: 800
+      alignment: 9
+      pivot: {x: 0.68, y: 0.4}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -345,12 +345,12 @@ TextureImporter:
       name: DoubleJump_7
       rect:
         serializedVersion: 2
-        x: 2790
-        y: 2290
-        width: 164
-        height: 70
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 2400
+        y: 1600
+        width: 800
+        height: 800
+      alignment: 9
+      pivot: {x: 0.68, y: 0.4}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -367,12 +367,12 @@ TextureImporter:
       name: DoubleJump_8
       rect:
         serializedVersion: 2
-        x: 315
-        y: 1941
-        width: 368
-        height: 366
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 0
+        y: 800
+        width: 800
+        height: 800
+      alignment: 9
+      pivot: {x: 0.68, y: 0.4}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -389,12 +389,12 @@ TextureImporter:
       name: DoubleJump_9
       rect:
         serializedVersion: 2
-        x: 480
-        y: 2298
-        width: 13
-        height: 12
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 800
+        y: 800
+        width: 800
+        height: 800
+      alignment: 9
+      pivot: {x: 0.68, y: 0.4}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -411,12 +411,12 @@ TextureImporter:
       name: DoubleJump_10
       rect:
         serializedVersion: 2
-        x: 1112
-        y: 2267
-        width: 23
-        height: 46
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 1600
+        y: 800
+        width: 800
+        height: 800
+      alignment: 9
+      pivot: {x: 0.68, y: 0.4}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -433,12 +433,12 @@ TextureImporter:
       name: DoubleJump_11
       rect:
         serializedVersion: 2
-        x: 1960
-        y: 2024
-        width: 320
-        height: 316
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 2400
+        y: 800
+        width: 800
+        height: 800
+      alignment: 9
+      pivot: {x: 0.68, y: 0.4}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -455,12 +455,12 @@ TextureImporter:
       name: DoubleJump_12
       rect:
         serializedVersion: 2
-        x: 2227
-        y: 2127
-        width: 82
-        height: 214
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 0
+        y: 0
+        width: 800
+        height: 800
+      alignment: 9
+      pivot: {x: 0.68, y: 0.4}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -477,12 +477,12 @@ TextureImporter:
       name: DoubleJump_13
       rect:
         serializedVersion: 2
-        x: 623
-        y: 2205
-        width: 67
-        height: 90
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 800
+        y: 0
+        width: 800
+        height: 800
+      alignment: 9
+      pivot: {x: 0.68, y: 0.4}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -499,12 +499,12 @@ TextureImporter:
       name: DoubleJump_14
       rect:
         serializedVersion: 2
-        x: 3098
-        y: 2193
-        width: 12
-        height: 53
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 1600
+        y: 0
+        width: 800
+        height: 800
+      alignment: 9
+      pivot: {x: 0.68, y: 0.4}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -521,12 +521,12 @@ TextureImporter:
       name: DoubleJump_15
       rect:
         serializedVersion: 2
-        x: 1955
-        y: 2048
-        width: 58
-        height: 81
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 2400
+        y: 0
+        width: 800
+        height: 800
+      alignment: 9
+      pivot: {x: 0.68, y: 0.4}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -535,226 +535,6 @@ TextureImporter:
       bones: []
       spriteID: d812893f694c27ba0800000000000000
       internalID: -6092591193267887731
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: DoubleJump_16
-      rect:
-        serializedVersion: 2
-        x: 2917
-        y: 2001
-        width: 74
-        height: 23
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 950d37c8274ed1d49a3a5dcc3fd16526
-      internalID: 144232521
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: DoubleJump_17
-      rect:
-        serializedVersion: 2
-        x: 354
-        y: 1229
-        width: 330
-        height: 311
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 3ce9b8992b6ba6244a64c392a64faad1
-      internalID: 1009992091
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: DoubleJump_18
-      rect:
-        serializedVersion: 2
-        x: 593
-        y: 1476
-        width: 67
-        height: 67
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 6087e22ee85a5a0498ab0b8412b4c6af
-      internalID: -2055575788
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: DoubleJump_19
-      rect:
-        serializedVersion: 2
-        x: 941
-        y: 1098
-        width: 529
-        height: 451
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 51b02aa063fdc0044b54a8c03c2857fb
-      internalID: -495024320
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: DoubleJump_20
-      rect:
-        serializedVersion: 2
-        x: 1784
-        y: 1054
-        width: 485
-        height: 486
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 0118a7394d8b82c46a9a699674be4c63
-      internalID: -341890259
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: DoubleJump_21
-      rect:
-        serializedVersion: 2
-        x: 2488
-        y: 1090
-        width: 622
-        height: 403
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 9a90e7d6a9654584099d22db00e27882
-      internalID: -691413577
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: DoubleJump_22
-      rect:
-        serializedVersion: 2
-        x: 87
-        y: 249
-        width: 615
-        height: 374
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 3fb8efb6863eb474c9df0ae6e9f7a705
-      internalID: -236346371
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: DoubleJump_23
-      rect:
-        serializedVersion: 2
-        x: 851
-        y: 82
-        width: 634
-        height: 386
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 1b85f7bbf7ea1a94b9cd0ff11016c75d
-      internalID: -1251101172
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: DoubleJump_24
-      rect:
-        serializedVersion: 2
-        x: 1698
-        y: 12
-        width: 611
-        height: 362
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 6101f63b608ba624c9ef0909ab609eea
-      internalID: -78395922
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: DoubleJump_25
-      rect:
-        serializedVersion: 2
-        x: 2446
-        y: 2
-        width: 639
-        height: 369
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 773242c400adb2b47828b13f95e46ec7
-      internalID: 1317679153
       vertices: []
       indices: 
       edges: []
@@ -773,7 +553,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries:
       - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":4.0},"gridSpriteSize":{"x":800.0,"y":800.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       DoubleJump_0: -116059596369708853
       DoubleJump_1: -5366337987226420094
@@ -783,17 +563,7 @@ TextureImporter:
       DoubleJump_13: 3386530787227258
       DoubleJump_14: -8841494240431530786
       DoubleJump_15: -6092591193267887731
-      DoubleJump_16: 144232521
-      DoubleJump_17: 1009992091
-      DoubleJump_18: -2055575788
-      DoubleJump_19: -495024320
       DoubleJump_2: -6209177734692245536
-      DoubleJump_20: -341890259
-      DoubleJump_21: -691413577
-      DoubleJump_22: -236346371
-      DoubleJump_23: -1251101172
-      DoubleJump_24: -78395922
-      DoubleJump_25: 1317679153
       DoubleJump_3: -4984793318890659156
       DoubleJump_4: -2139518514001888389
       DoubleJump_5: 3579747147624700429

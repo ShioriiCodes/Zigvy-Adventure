@@ -1,55 +1,55 @@
 fileFormatVersion: 2
-guid: 43d2741a2436fe8428489d16cc83e891
+guid: ab4b3058f4d576940b396e9eee6d907d
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 7174325096924412093
-    second: final-boss-power-2-ezgif.com-gif-to-sprite-converter_0
+      213: -9181339842874807710
+    second: final-boss-power-2_0
   - first:
-      213: -5480073887793847446
-    second: final-boss-power-2-ezgif.com-gif-to-sprite-converter_1
+      213: 2910165263058884533
+    second: final-boss-power-2_1
   - first:
-      213: -2577171767017026990
-    second: final-boss-power-2-ezgif.com-gif-to-sprite-converter_2
+      213: -7910835845498449618
+    second: final-boss-power-2_2
   - first:
-      213: 5883775568937373955
-    second: final-boss-power-2-ezgif.com-gif-to-sprite-converter_3
+      213: -1982143454908164078
+    second: final-boss-power-2_3
   - first:
-      213: 1099204339790812478
-    second: final-boss-power-2-ezgif.com-gif-to-sprite-converter_4
+      213: -7377387266281887955
+    second: final-boss-power-2_4
   - first:
-      213: 9017654400452967307
-    second: final-boss-power-2-ezgif.com-gif-to-sprite-converter_5
+      213: 6126458289105505642
+    second: final-boss-power-2_5
   - first:
-      213: -8620114403039850080
-    second: final-boss-power-2-ezgif.com-gif-to-sprite-converter_6
+      213: 1975210109105488006
+    second: final-boss-power-2_6
   - first:
-      213: -1362602642880933779
-    second: final-boss-power-2-ezgif.com-gif-to-sprite-converter_7
+      213: -1100764555042577943
+    second: final-boss-power-2_7
   - first:
-      213: 5803113284576611134
-    second: final-boss-power-2-ezgif.com-gif-to-sprite-converter_8
+      213: -1530076119305090285
+    second: final-boss-power-2_8
   - first:
-      213: -1571891537233382135
-    second: final-boss-power-2-ezgif.com-gif-to-sprite-converter_9
+      213: 6565680009505311490
+    second: final-boss-power-2_9
   - first:
-      213: -7800882299636916722
-    second: final-boss-power-2-ezgif.com-gif-to-sprite-converter_10
+      213: -778476091540989728
+    second: final-boss-power-2_10
   - first:
-      213: -3102802366889866564
-    second: final-boss-power-2-ezgif.com-gif-to-sprite-converter_11
+      213: 6100127785443349933
+    second: final-boss-power-2_11
   - first:
-      213: 965244293594667443
-    second: final-boss-power-2-ezgif.com-gif-to-sprite-converter_12
+      213: 4233590664330979299
+    second: final-boss-power-2_12
   - first:
-      213: -7884311451665379505
-    second: final-boss-power-2-ezgif.com-gif-to-sprite-converter_13
+      213: 6116941153480379192
+    second: final-boss-power-2_13
   - first:
-      213: 4449511259919258067
-    second: final-boss-power-2-ezgif.com-gif-to-sprite-converter_14
+      213: -698661030098467566
+    second: final-boss-power-2_14
   - first:
-      213: -6557241433804429308
-    second: final-boss-power-2-ezgif.com-gif-to-sprite-converter_15
+      213: 3261178982142789813
+    second: final-boss-power-2_15
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -158,353 +158,353 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: final-boss-power-2-ezgif.com-gif-to-sprite-converter_0
+      name: final-boss-power-2_0
       rect:
         serializedVersion: 2
-        x: 323
-        y: 6193
-        width: 1250
-        height: 1030
+        x: 0
+        y: 5760
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: db879591aa2509360800000000000000
-      internalID: 7174325096924412093
+      spriteID: 26a6e47ce04559080800000000000000
+      internalID: -9181339842874807710
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: final-boss-power-2-ezgif.com-gif-to-sprite-converter_1
+      name: final-boss-power-2_1
       rect:
         serializedVersion: 2
-        x: 2245
-        y: 6159
-        width: 1257
-        height: 1058
+        x: 1920
+        y: 5760
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a63672f65ddd2f3b0800000000000000
-      internalID: -5480073887793847446
+      spriteID: 5b75e4653ebf26820800000000000000
+      internalID: 2910165263058884533
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: final-boss-power-2-ezgif.com-gif-to-sprite-converter_2
+      name: final-boss-power-2_2
       rect:
         serializedVersion: 2
-        x: 4162
-        y: 6180
-        width: 1260
-        height: 1035
+        x: 3840
+        y: 5760
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 25ac8cdaeeb0c3cd0800000000000000
-      internalID: -2577171767017026990
+      spriteID: e2153a046b0173290800000000000000
+      internalID: -7910835845498449618
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: final-boss-power-2-ezgif.com-gif-to-sprite-converter_3
+      name: final-boss-power-2_3
       rect:
         serializedVersion: 2
-        x: 6081
-        y: 6199
-        width: 1250
-        height: 1019
+        x: 5760
+        y: 5760
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 30152a4d4be57a150800000000000000
-      internalID: 5883775568937373955
+      spriteID: 218555497030e74e0800000000000000
+      internalID: -1982143454908164078
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: final-boss-power-2-ezgif.com-gif-to-sprite-converter_4
+      name: final-boss-power-2_4
       rect:
         serializedVersion: 2
-        x: 322
-        y: 4321
-        width: 1268
-        height: 988
+        x: 0
+        y: 3840
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e359cc0f588214f00800000000000000
-      internalID: 1099204339790812478
+      spriteID: d2727ce4e514e9990800000000000000
+      internalID: -7377387266281887955
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: final-boss-power-2-ezgif.com-gif-to-sprite-converter_5
+      name: final-boss-power-2_5
       rect:
         serializedVersion: 2
-        x: 2239
-        y: 4321
-        width: 1264
-        height: 979
+        x: 1920
+        y: 3840
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b8bbc3e46e4252d70800000000000000
-      internalID: 9017654400452967307
+      spriteID: a6d8165ca5d850550800000000000000
+      internalID: 6126458289105505642
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: final-boss-power-2-ezgif.com-gif-to-sprite-converter_6
+      name: final-boss-power-2_6
       rect:
         serializedVersion: 2
-        x: 4169
-        y: 4315
-        width: 1264
-        height: 975
+        x: 3840
+        y: 3840
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0a1d49b2f933f5880800000000000000
-      internalID: -8620114403039850080
+      spriteID: 6804efd012b596b10800000000000000
+      internalID: 1975210109105488006
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: final-boss-power-2-ezgif.com-gif-to-sprite-converter_7
+      name: final-boss-power-2_7
       rect:
         serializedVersion: 2
-        x: 6081
-        y: 4286
-        width: 1267
-        height: 993
+        x: 5760
+        y: 3840
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d60d21d9d10171de0800000000000000
-      internalID: -1362602642880933779
+      spriteID: 9e1a853287c49b0f0800000000000000
+      internalID: -1100764555042577943
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: final-boss-power-2-ezgif.com-gif-to-sprite-converter_8
+      name: final-boss-power-2_8
       rect:
         serializedVersion: 2
-        x: 323
-        y: 2353
-        width: 1250
-        height: 1030
+        x: 0
+        y: 1920
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e3b0a8e39ccc88050800000000000000
-      internalID: 5803113284576611134
+      spriteID: 31b038d40e314cae0800000000000000
+      internalID: -1530076119305090285
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: final-boss-power-2-ezgif.com-gif-to-sprite-converter_9
+      name: final-boss-power-2_9
       rect:
         serializedVersion: 2
-        x: 2245
-        y: 2319
-        width: 1257
-        height: 1058
+        x: 1920
+        y: 1920
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 905f2c1a9f48f2ae0800000000000000
-      internalID: -1571891537233382135
+      spriteID: 20b8273ae2bfd1b50800000000000000
+      internalID: 6565680009505311490
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: final-boss-power-2-ezgif.com-gif-to-sprite-converter_10
+      name: final-boss-power-2_10
       rect:
         serializedVersion: 2
-        x: 4162
-        y: 2340
-        width: 1260
-        height: 1035
+        x: 3840
+        y: 1920
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e0e528b11e2bdb390800000000000000
-      internalID: -7800882299636916722
+      spriteID: 0e890998e1c4235f0800000000000000
+      internalID: -778476091540989728
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: final-boss-power-2-ezgif.com-gif-to-sprite-converter_11
+      name: final-boss-power-2_11
       rect:
         serializedVersion: 2
-        x: 6081
-        y: 2359
-        width: 1250
-        height: 1019
+        x: 5760
+        y: 1920
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: cbac949cfa1a0f4d0800000000000000
-      internalID: -3102802366889866564
+      spriteID: da557d7a6e108a450800000000000000
+      internalID: 6100127785443349933
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: final-boss-power-2-ezgif.com-gif-to-sprite-converter_12
+      name: final-boss-power-2_12
       rect:
         serializedVersion: 2
-        x: 322
-        y: 481
-        width: 1268
-        height: 988
+        x: 0
+        y: 0
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 3b9de29229c356d00800000000000000
-      internalID: 965244293594667443
+      spriteID: 3e7abd7574cb0ca30800000000000000
+      internalID: 4233590664330979299
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: final-boss-power-2-ezgif.com-gif-to-sprite-converter_13
+      name: final-boss-power-2_13
       rect:
         serializedVersion: 2
-        x: 2239
-        y: 481
-        width: 1264
-        height: 979
+        x: 1920
+        y: 0
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f4fc0f0f18c459290800000000000000
-      internalID: -7884311451665379505
+      spriteID: 83b8a25f19db3e450800000000000000
+      internalID: 6116941153480379192
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: final-boss-power-2-ezgif.com-gif-to-sprite-converter_14
+      name: final-boss-power-2_14
       rect:
         serializedVersion: 2
-        x: 4169
-        y: 475
-        width: 1264
-        height: 975
+        x: 3840
+        y: 0
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 3d196979ae6dfbd30800000000000000
-      internalID: 4449511259919258067
+      spriteID: 215829aae7bdd46f0800000000000000
+      internalID: -698661030098467566
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: final-boss-power-2-ezgif.com-gif-to-sprite-converter_15
+      name: final-boss-power-2_15
       rect:
         serializedVersion: 2
-        x: 6081
-        y: 446
-        width: 1267
-        height: 993
+        x: 5760
+        y: 0
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4082d9f58affff4a0800000000000000
-      internalID: -6557241433804429308
+      spriteID: 5b8479b7109024d20800000000000000
+      internalID: 3261178982142789813
       vertices: []
       indices: 
       edges: []
@@ -513,7 +513,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 9250ec1afe70471499468914a87e476b
     internalID: 0
     vertices: []
     indices: 
@@ -521,24 +521,26 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":4.0},"gridSpriteSize":{"x":1920.0,"y":1920.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      final-boss-power-2-ezgif.com-gif-to-sprite-converter_0: 7174325096924412093
-      final-boss-power-2-ezgif.com-gif-to-sprite-converter_1: -5480073887793847446
-      final-boss-power-2-ezgif.com-gif-to-sprite-converter_10: -7800882299636916722
-      final-boss-power-2-ezgif.com-gif-to-sprite-converter_11: -3102802366889866564
-      final-boss-power-2-ezgif.com-gif-to-sprite-converter_12: 965244293594667443
-      final-boss-power-2-ezgif.com-gif-to-sprite-converter_13: -7884311451665379505
-      final-boss-power-2-ezgif.com-gif-to-sprite-converter_14: 4449511259919258067
-      final-boss-power-2-ezgif.com-gif-to-sprite-converter_15: -6557241433804429308
-      final-boss-power-2-ezgif.com-gif-to-sprite-converter_2: -2577171767017026990
-      final-boss-power-2-ezgif.com-gif-to-sprite-converter_3: 5883775568937373955
-      final-boss-power-2-ezgif.com-gif-to-sprite-converter_4: 1099204339790812478
-      final-boss-power-2-ezgif.com-gif-to-sprite-converter_5: 9017654400452967307
-      final-boss-power-2-ezgif.com-gif-to-sprite-converter_6: -8620114403039850080
-      final-boss-power-2-ezgif.com-gif-to-sprite-converter_7: -1362602642880933779
-      final-boss-power-2-ezgif.com-gif-to-sprite-converter_8: 5803113284576611134
-      final-boss-power-2-ezgif.com-gif-to-sprite-converter_9: -1571891537233382135
+      final-boss-power-2_0: -9181339842874807710
+      final-boss-power-2_1: 2910165263058884533
+      final-boss-power-2_10: -778476091540989728
+      final-boss-power-2_11: 6100127785443349933
+      final-boss-power-2_12: 4233590664330979299
+      final-boss-power-2_13: 6116941153480379192
+      final-boss-power-2_14: -698661030098467566
+      final-boss-power-2_15: 3261178982142789813
+      final-boss-power-2_2: -7910835845498449618
+      final-boss-power-2_3: -1982143454908164078
+      final-boss-power-2_4: -7377387266281887955
+      final-boss-power-2_5: 6126458289105505642
+      final-boss-power-2_6: 1975210109105488006
+      final-boss-power-2_7: -1100764555042577943
+      final-boss-power-2_8: -1530076119305090285
+      final-boss-power-2_9: 6565680009505311490
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

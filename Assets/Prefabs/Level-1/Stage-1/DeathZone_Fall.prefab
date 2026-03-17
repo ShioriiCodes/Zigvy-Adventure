@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 890055318276440897}
   - component: {fileID: 6249397736619352055}
   - component: {fileID: 3112536383405369333}
+  - component: {fileID: 686897314455714114}
   m_Layer: 0
   m_Name: DeathZone_Fall
   m_TagString: Untagged
@@ -67,7 +68,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 436.28357, y: -1.8908796}
+  m_Offset: {x: 436.28357, y: -6.7054214}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -77,7 +78,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 927.82214, y: 4.7817593}
+  m_Size: {x: 927.82214, y: 7.5069733}
   m_EdgeRadius: 0
 --- !u!114 &3112536383405369333
 MonoBehaviour:
@@ -91,4 +92,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2528c072f847a1b4ea032f1caae6b55c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DeathZone2D
+  forceTrigger: 1
+--- !u!114 &686897314455714114
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6752555790490693534}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1c62000f3ec2ea4ca0035d52e2d98ed, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyDeathZone2D
   forceTrigger: 1

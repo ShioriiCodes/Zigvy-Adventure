@@ -1,0 +1,586 @@
+fileFormatVersion: 2
+guid: 449d2a9dca273be4d9a813c8928c6f5e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3631703418577229071
+    second: santelmo-death-ezgif.com-gif-to-sprite-converter_0
+  - first:
+      213: -4373476780248355402
+    second: santelmo-death-ezgif.com-gif-to-sprite-converter_1
+  - first:
+      213: 761624074795381486
+    second: santelmo-death-ezgif.com-gif-to-sprite-converter_2
+  - first:
+      213: 6780459679267995673
+    second: santelmo-death-ezgif.com-gif-to-sprite-converter_3
+  - first:
+      213: -2948096117918406340
+    second: santelmo-death-ezgif.com-gif-to-sprite-converter_4
+  - first:
+      213: 3692999687655788623
+    second: santelmo-death-ezgif.com-gif-to-sprite-converter_5
+  - first:
+      213: 825237464980242650
+    second: santelmo-death-ezgif.com-gif-to-sprite-converter_6
+  - first:
+      213: -8763458304497264964
+    second: santelmo-death-ezgif.com-gif-to-sprite-converter_7
+  - first:
+      213: -7738444616740913130
+    second: santelmo-death-ezgif.com-gif-to-sprite-converter_8
+  - first:
+      213: 6672459817254092158
+    second: santelmo-death-ezgif.com-gif-to-sprite-converter_9
+  - first:
+      213: -370351400160949388
+    second: santelmo-death-ezgif.com-gif-to-sprite-converter_10
+  - first:
+      213: 1801004789987887785
+    second: santelmo-death-ezgif.com-gif-to-sprite-converter_11
+  - first:
+      213: -3763887095257888938
+    second: santelmo-death-ezgif.com-gif-to-sprite-converter_12
+  - first:
+      213: 279005596962003362
+    second: santelmo-death-ezgif.com-gif-to-sprite-converter_13
+  - first:
+      213: -4534460908500213327
+    second: santelmo-death-ezgif.com-gif-to-sprite-converter_14
+  - first:
+      213: 6347160807864704156
+    second: santelmo-death-ezgif.com-gif-to-sprite-converter_15
+  - first:
+      213: 4722705121597732448
+    second: santelmo-death-ezgif.com-gif-to-sprite-converter_16
+  - first:
+      213: -4031379951733745971
+    second: santelmo-death-ezgif.com-gif-to-sprite-converter_17
+  - first:
+      213: -7182022212262823093
+    second: santelmo-death-ezgif.com-gif-to-sprite-converter_18
+  - first:
+      213: -5977045150899402070
+    second: santelmo-death-ezgif.com-gif-to-sprite-converter_19
+  - first:
+      213: 3385614192245490341
+    second: santelmo-death-ezgif.com-gif-to-sprite-converter_20
+  - first:
+      213: -7190311072632109268
+    second: santelmo-death-ezgif.com-gif-to-sprite-converter_21
+  - first:
+      213: -4957167132083718914
+    second: santelmo-death-ezgif.com-gif-to-sprite-converter_22
+  - first:
+      213: 3700353038124346373
+    second: santelmo-death-ezgif.com-gif-to-sprite-converter_23
+  - first:
+      213: -5830096628702551315
+    second: santelmo-death-ezgif.com-gif-to-sprite-converter_24
+  - first:
+      213: 3107336805527011510
+    second: santelmo-death-ezgif.com-gif-to-sprite-converter_25
+  - first:
+      213: -6179819616701602406
+    second: santelmo-death-ezgif.com-gif-to-sprite-converter_26
+  - first:
+      213: 4601966941967042011
+    second: santelmo-death-ezgif.com-gif-to-sprite-converter_27
+  - first:
+      213: 8275396646399453022
+    second: santelmo-death-ezgif.com-gif-to-sprite-converter_28
+  - first:
+      213: 581315975720906589
+    second: santelmo-death-ezgif.com-gif-to-sprite-converter_29
+  - first:
+      213: -2989090673489001338
+    second: santelmo-death-ezgif.com-gif-to-sprite-converter_30
+  - first:
+      213: 3080698888992434693
+    second: santelmo-death-ezgif.com-gif-to-sprite-converter_31
+  - first:
+      213: -2946904022548901492
+    second: santelmo-death-ezgif.com-gif-to-sprite-converter_32
+  - first:
+      213: -8035221569536283571
+    second: santelmo-death-ezgif.com-gif-to-sprite-converter_33
+  - first:
+      213: 5974505894295087335
+    second: santelmo-death-ezgif.com-gif-to-sprite-converter_34
+  - first:
+      213: 3798047261285940251
+    second: santelmo-death-ezgif.com-gif-to-sprite-converter_35
+  - first:
+      213: 5609078291310710764
+    second: santelmo-death-ezgif.com-gif-to-sprite-converter_36
+  - first:
+      213: 2892577422873663163
+    second: santelmo-death-ezgif.com-gif-to-sprite-converter_37
+  - first:
+      213: 2588472816746876906
+    second: santelmo-death-ezgif.com-gif-to-sprite-converter_38
+  - first:
+      213: -6794150645077499782
+    second: santelmo-death-ezgif.com-gif-to-sprite-converter_39
+  - first:
+      213: -1453906061605871063
+    second: santelmo-death-ezgif.com-gif-to-sprite-converter_40
+  - first:
+      213: -1259077683066660401
+    second: santelmo-death-ezgif.com-gif-to-sprite-converter_41
+  - first:
+      213: 914902231450921553
+    second: santelmo-death-ezgif.com-gif-to-sprite-converter_42
+  - first:
+      213: -1016949977223708840
+    second: santelmo-death-ezgif.com-gif-to-sprite-converter_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: santelmo-death-ezgif.com-gif-to-sprite-converter_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 5760
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fae12e7bf8999dc0800000000000000
+      internalID: -3631703418577229071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santelmo-death-ezgif.com-gif-to-sprite-converter_1
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 5760
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bda0ef3a0a4e43c0800000000000000
+      internalID: -4373476780248355402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santelmo-death-ezgif.com-gif-to-sprite-converter_2
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 5760
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee2709e8f05d19a00800000000000000
+      internalID: 761624074795381486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santelmo-death-ezgif.com-gif-to-sprite-converter_3
+      rect:
+        serializedVersion: 2
+        x: 5760
+        y: 5760
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 910c0a46728091e50800000000000000
+      internalID: 6780459679267995673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santelmo-death-ezgif.com-gif-to-sprite-converter_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3840
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c39e3cf43324617d0800000000000000
+      internalID: -2948096117918406340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santelmo-death-ezgif.com-gif-to-sprite-converter_5
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 3840
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f401a5a46ab204330800000000000000
+      internalID: 3692999687655788623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santelmo-death-ezgif.com-gif-to-sprite-converter_6
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 3840
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad0cd732a15d37b00800000000000000
+      internalID: 825237464980242650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santelmo-death-ezgif.com-gif-to-sprite-converter_7
+      rect:
+        serializedVersion: 2
+        x: 5760
+        y: 3840
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb65e745a11f16680800000000000000
+      internalID: -8763458304497264964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santelmo-death-ezgif.com-gif-to-sprite-converter_8
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1920
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 610cf110f958b9490800000000000000
+      internalID: -7738444616740913130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santelmo-death-ezgif.com-gif-to-sprite-converter_9
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 1920
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7d7f710ad6599c50800000000000000
+      internalID: 6672459817254092158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santelmo-death-ezgif.com-gif-to-sprite-converter_10
+      rect:
+        serializedVersion: 2
+        x: 5760
+        y: 1920
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47b865f1d5f3cdaf0800000000000000
+      internalID: -370351400160949388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santelmo-death-ezgif.com-gif-to-sprite-converter_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aa410a70547ef810800000000000000
+      internalID: 1801004789987887785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santelmo-death-ezgif.com-gif-to-sprite-converter_12
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 0
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6570a78f0acf3cbc0800000000000000
+      internalID: -3763887095257888938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santelmo-death-ezgif.com-gif-to-sprite-converter_13
+      rect:
+        serializedVersion: 2
+        x: 5760
+        y: 0
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a91449bc1a3fd300800000000000000
+      internalID: 279005596962003362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 018ee2a361b69544dbbe2c02ce0222cc
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":4.0},"gridSpriteSize":{"x":1920.0,"y":1920.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      santelmo-death-ezgif.com-gif-to-sprite-converter_0: -3631703418577229071
+      santelmo-death-ezgif.com-gif-to-sprite-converter_1: -4373476780248355402
+      santelmo-death-ezgif.com-gif-to-sprite-converter_10: -370351400160949388
+      santelmo-death-ezgif.com-gif-to-sprite-converter_11: 1801004789987887785
+      santelmo-death-ezgif.com-gif-to-sprite-converter_12: -3763887095257888938
+      santelmo-death-ezgif.com-gif-to-sprite-converter_13: 279005596962003362
+      santelmo-death-ezgif.com-gif-to-sprite-converter_2: 761624074795381486
+      santelmo-death-ezgif.com-gif-to-sprite-converter_3: 6780459679267995673
+      santelmo-death-ezgif.com-gif-to-sprite-converter_4: -2948096117918406340
+      santelmo-death-ezgif.com-gif-to-sprite-converter_5: 3692999687655788623
+      santelmo-death-ezgif.com-gif-to-sprite-converter_6: 825237464980242650
+      santelmo-death-ezgif.com-gif-to-sprite-converter_7: -8763458304497264964
+      santelmo-death-ezgif.com-gif-to-sprite-converter_8: -7738444616740913130
+      santelmo-death-ezgif.com-gif-to-sprite-converter_9: 6672459817254092158
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

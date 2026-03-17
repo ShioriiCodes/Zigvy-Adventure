@@ -1,0 +1,710 @@
+fileFormatVersion: 2
+guid: 8ca19c0d7a2eb764b89f2b402740bd12
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3361584798760103191
+    second: final-boss-power-3_0
+  - first:
+      213: 3631009329019677622
+    second: final-boss-power-3_1
+  - first:
+      213: -3051150055641234534
+    second: final-boss-power-3_2
+  - first:
+      213: -8053210862042742123
+    second: final-boss-power-3_3
+  - first:
+      213: 3491630034742870297
+    second: final-boss-power-3_4
+  - first:
+      213: 1881106585555650359
+    second: final-boss-power-3_5
+  - first:
+      213: -8084282752401411618
+    second: final-boss-power-3_6
+  - first:
+      213: 5057861654782738216
+    second: final-boss-power-3_7
+  - first:
+      213: 728754571463020967
+    second: final-boss-power-3_8
+  - first:
+      213: 6150288847685240324
+    second: final-boss-power-3_9
+  - first:
+      213: 6130642254800693236
+    second: final-boss-power-3_10
+  - first:
+      213: -7314560989649608375
+    second: final-boss-power-3_11
+  - first:
+      213: -4953199941755463571
+    second: final-boss-power-3_12
+  - first:
+      213: 8205327324212919048
+    second: final-boss-power-3_13
+  - first:
+      213: 6641038557146130297
+    second: final-boss-power-3_14
+  - first:
+      213: -12738687037444654
+    second: final-boss-power-3_15
+  - first:
+      213: -314556985198050585
+    second: final-boss-power-3_16
+  - first:
+      213: 6878149373162779113
+    second: final-boss-power-3_17
+  - first:
+      213: -8631346916564359972
+    second: final-boss-power-3_18
+  - first:
+      213: -4536620904589382845
+    second: final-boss-power-3_19
+  - first:
+      213: -6670080405934954553
+    second: final-boss-power-3_20
+  - first:
+      213: -8934741250295648222
+    second: final-boss-power-3_21
+  - first:
+      213: -915306420099407133
+    second: final-boss-power-3_22
+  - first:
+      213: -6895542636514424644
+    second: final-boss-power-3_23
+  - first:
+      213: -4148666599470580787
+    second: final-boss-power-3_24
+  - first:
+      213: -4483688976593218847
+    second: final-boss-power-3_25
+  - first:
+      213: 6862572925851314354
+    second: final-boss-power-3_26
+  - first:
+      213: -2345712591900678827
+    second: final-boss-power-3_27
+  - first:
+      213: 6334232570600588108
+    second: final-boss-power-3_28
+  - first:
+      213: 747206530474995052
+    second: final-boss-power-3_29
+  - first:
+      213: 702571234656585317
+    second: final-boss-power-3_30
+  - first:
+      213: 83364624362234510
+    second: final-boss-power-3_31
+  - first:
+      213: 2533307749459019084
+    second: final-boss-power-3_32
+  - first:
+      213: -5385340068238588523
+    second: final-boss-power-3_33
+  - first:
+      213: -901651957646071490
+    second: final-boss-power-3_34
+  - first:
+      213: 6609312687824475752
+    second: final-boss-power-3_35
+  - first:
+      213: 8675435241735547833
+    second: final-boss-power-3_36
+  - first:
+      213: 8494210012966861515
+    second: final-boss-power-3_37
+  - first:
+      213: 8823777346058784358
+    second: final-boss-power-3_38
+  - first:
+      213: 6570735029839758607
+    second: final-boss-power-3_39
+  - first:
+      213: 8999059315113310735
+    second: final-boss-power-3_40
+  - first:
+      213: 3114082345022250662
+    second: final-boss-power-3_41
+  - first:
+      213: -6786204305938659179
+    second: final-boss-power-3_42
+  - first:
+      213: -5092905327386496920
+    second: final-boss-power-3_43
+  - first:
+      213: 5857051054242235049
+    second: final-boss-power-3_44
+  - first:
+      213: -2899085797283029836
+    second: final-boss-power-3_45
+  - first:
+      213: -2821413933594990775
+    second: final-boss-power-3_46
+  - first:
+      213: 6530130348797199189
+    second: final-boss-power-3_47
+  - first:
+      213: 7543399640544699833
+    second: final-boss-power-3_48
+  - first:
+      213: -6300198258660285963
+    second: final-boss-power-3_49
+  - first:
+      213: -8525481617918184775
+    second: final-boss-power-3_50
+  - first:
+      213: 6585481995350813685
+    second: final-boss-power-3_51
+  - first:
+      213: 1104634980335376449
+    second: final-boss-power-3_52
+  - first:
+      213: 113309024790362200
+    second: final-boss-power-3_53
+  - first:
+      213: -1749846842415646815
+    second: final-boss-power-3_54
+  - first:
+      213: -3007299758608028486
+    second: final-boss-power-3_55
+  - first:
+      213: 1271841169673508854
+    second: final-boss-power-3_56
+  - first:
+      213: 4154134600472014348
+    second: final-boss-power-3_57
+  - first:
+      213: 7602916331098041632
+    second: final-boss-power-3_58
+  - first:
+      213: -5707724041848013854
+    second: final-boss-power-3_59
+  - first:
+      213: 4496752876564355496
+    second: final-boss-power-3_60
+  - first:
+      213: -6176233071338118034
+    second: final-boss-power-3_61
+  - first:
+      213: -2217683859075475135
+    second: final-boss-power-3_62
+  - first:
+      213: 4919148063264573861
+    second: final-boss-power-3_63
+  - first:
+      213: 5889760847561462116
+    second: final-boss-power-3_64
+  - first:
+      213: 797515212669293283
+    second: final-boss-power-3_65
+  - first:
+      213: -243320685087221344
+    second: final-boss-power-3_66
+  - first:
+      213: -6636226165227614359
+    second: final-boss-power-3_67
+  - first:
+      213: 1721607144917937579
+    second: final-boss-power-3_68
+  - first:
+      213: -7606923287218105099
+    second: final-boss-power-3_69
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: final-boss-power-3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 5760
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71de274609fb6ae20800000000000000
+      internalID: 3361584798760103191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final-boss-power-3_1
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 5760
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bbe8503fbfe36230800000000000000
+      internalID: 3631009329019677622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final-boss-power-3_2
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 5760
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a934719a03328a5d0800000000000000
+      internalID: -3051150055641234534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final-boss-power-3_3
+      rect:
+        serializedVersion: 2
+        x: 5760
+        y: 5760
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59200a2836f3d3090800000000000000
+      internalID: -8053210862042742123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final-boss-power-3_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3840
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9110fe36403c47030800000000000000
+      internalID: 3491630034742870297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final-boss-power-3_5
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 3840
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73741b819780b1a10800000000000000
+      internalID: 1881106585555650359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final-boss-power-3_6
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 3840
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed1fb474babdecf80800000000000000
+      internalID: -8084282752401411618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final-boss-power-3_7
+      rect:
+        serializedVersion: 2
+        x: 5760
+        y: 3840
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82ff4689062213640800000000000000
+      internalID: 5057861654782738216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final-boss-power-3_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1920
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a1de70fb6e0d1a00800000000000000
+      internalID: 728754571463020967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final-boss-power-3_9
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1920
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40643501f173a5550800000000000000
+      internalID: 6150288847685240324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final-boss-power-3_10
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 1920
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f7256236aa641550800000000000000
+      internalID: 6130642254800693236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final-boss-power-3_11
+      rect:
+        serializedVersion: 2
+        x: 5760
+        y: 1920
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 941610cb8857d7a90800000000000000
+      internalID: -7314560989649608375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final-boss-power-3_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d681e2a65e2b24bb0800000000000000
+      internalID: -4953199941755463571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final-boss-power-3_13
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 0
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80b74894abd2fd170800000000000000
+      internalID: 8205327324212919048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final-boss-power-3_14
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 0
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9772e5ac165b92c50800000000000000
+      internalID: 6641038557146130297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final-boss-power-3_15
+      rect:
+        serializedVersion: 2
+        x: 5760
+        y: 0
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dd6a3c4b3eb2dff0800000000000000
+      internalID: -12738687037444654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0b587644d1b75e346b358c420171b902
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":4.0},"gridSpriteSize":{"x":1920.0,"y":1920.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      final-boss-power-3_0: 3361584798760103191
+      final-boss-power-3_1: 3631009329019677622
+      final-boss-power-3_10: 6130642254800693236
+      final-boss-power-3_11: -7314560989649608375
+      final-boss-power-3_12: -4953199941755463571
+      final-boss-power-3_13: 8205327324212919048
+      final-boss-power-3_14: 6641038557146130297
+      final-boss-power-3_15: -12738687037444654
+      final-boss-power-3_2: -3051150055641234534
+      final-boss-power-3_3: -8053210862042742123
+      final-boss-power-3_4: 3491630034742870297
+      final-boss-power-3_5: 1881106585555650359
+      final-boss-power-3_6: -8084282752401411618
+      final-boss-power-3_7: 5057861654782738216
+      final-boss-power-3_8: 728754571463020967
+      final-boss-power-3_9: 6150288847685240324
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

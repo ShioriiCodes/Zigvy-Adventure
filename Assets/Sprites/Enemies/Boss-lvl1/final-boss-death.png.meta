@@ -155,12 +155,12 @@ TextureImporter:
       name: final-boss-death_0
       rect:
         serializedVersion: 2
-        x: 323
-        y: 6228
-        width: 1202
-        height: 989
+        x: 0
+        y: 5760
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -177,12 +177,12 @@ TextureImporter:
       name: final-boss-death_1
       rect:
         serializedVersion: 2
-        x: 2169
-        y: 6229
-        width: 1345
-        height: 998
+        x: 1920
+        y: 5760
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -199,12 +199,12 @@ TextureImporter:
       name: final-boss-death_2
       rect:
         serializedVersion: 2
-        x: 4065
-        y: 6213
-        width: 1406
-        height: 1025
+        x: 3840
+        y: 5760
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -221,12 +221,12 @@ TextureImporter:
       name: final-boss-death_3
       rect:
         serializedVersion: 2
-        x: 6001
-        y: 6193
-        width: 1399
-        height: 1054
+        x: 5760
+        y: 5760
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -243,12 +243,12 @@ TextureImporter:
       name: final-boss-death_4
       rect:
         serializedVersion: 2
-        x: 275
-        y: 4266
-        width: 1355
-        height: 1073
+        x: 0
+        y: 3840
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -265,12 +265,12 @@ TextureImporter:
       name: final-boss-death_5
       rect:
         serializedVersion: 2
-        x: 2279
-        y: 4255
-        width: 1216
-        height: 1122
+        x: 1920
+        y: 3840
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -287,12 +287,12 @@ TextureImporter:
       name: final-boss-death_6
       rect:
         serializedVersion: 2
-        x: 4282
-        y: 4234
-        width: 990
-        height: 1143
+        x: 3840
+        y: 3840
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -309,12 +309,12 @@ TextureImporter:
       name: final-boss-death_7
       rect:
         serializedVersion: 2
-        x: 6332
-        y: 4205
-        width: 713
-        height: 1172
+        x: 5760
+        y: 3840
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -331,12 +331,12 @@ TextureImporter:
       name: final-boss-death_8
       rect:
         serializedVersion: 2
-        x: 662
-        y: 2285
-        width: 589
-        height: 1172
+        x: 0
+        y: 1920
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -353,12 +353,12 @@ TextureImporter:
       name: final-boss-death_9
       rect:
         serializedVersion: 2
-        x: 2419
-        y: 2296
-        width: 748
-        height: 1161
+        x: 1920
+        y: 1920
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -375,12 +375,12 @@ TextureImporter:
       name: final-boss-death_10
       rect:
         serializedVersion: 2
-        x: 4194
-        y: 2294
-        width: 897
-        height: 1125
+        x: 3840
+        y: 1920
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -397,12 +397,12 @@ TextureImporter:
       name: final-boss-death_11
       rect:
         serializedVersion: 2
-        x: 6110
-        y: 2500
-        width: 963
-        height: 1001
+        x: 5760
+        y: 1920
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -419,12 +419,12 @@ TextureImporter:
       name: final-boss-death_12
       rect:
         serializedVersion: 2
-        x: 417
-        y: 542
-        width: 1077
-        height: 816
+        x: 0
+        y: 0
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -441,12 +441,12 @@ TextureImporter:
       name: final-boss-death_13
       rect:
         serializedVersion: 2
-        x: 2348
-        y: 474
-        width: 1146
-        height: 641
+        x: 1920
+        y: 0
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -463,7 +463,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: ba0c78a02b1cb4343a8a31492d45aca6
     internalID: 0
     vertices: []
     indices: 
@@ -471,7 +471,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":4.0},"gridSpriteSize":{"x":1920.0,"y":1920.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       final-boss-death_0: -8993137402327220707
       final-boss-death_1: -4745550759089570403

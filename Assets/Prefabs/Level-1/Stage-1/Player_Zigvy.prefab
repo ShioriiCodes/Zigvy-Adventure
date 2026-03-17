@@ -27,7 +27,7 @@ Transform:
   m_GameObject: {fileID: 595084241295496659}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 2.5, y: -0.1, z: 0}
+  m_LocalPosition: {x: 0.84, y: 0.64, z: 0}
   m_LocalScale: {x: 0.34961888, y: 0.34961888, z: 0.34961888}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -151,7 +151,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 5.07, y: -13.716, z: -1}
-  m_LocalScale: {x: 0.44436228, y: 0.44436228, z: 0.44436228}
+  m_LocalScale: {x: 0.40912437, y: 0.40912437, z: 0.40912437}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 5435982525113827027}
@@ -192,8 +192,8 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 1.9719571, y: -0.6103023}
-  m_Size: {x: 2.26459, y: 2.26459}
+  m_Offset: {x: 0.21083423, y: 0.16557536}
+  m_Size: {x: 2.2399566, y: 2.2645862}
   m_Direction: 0
 --- !u!50 &7701691076185661651
 Rigidbody2D:
@@ -413,7 +413,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth2D
   maxHP: 5
-  invulnTime: 3
+  invulnTime: 1.8
   restartDelay: 3
   restartOverlay: {fileID: 0}
   deathTriggerName: Die
@@ -582,7 +582,7 @@ Transform:
   m_GameObject: {fileID: 8748513855453524910}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 2.01, y: -1.42, z: 0}
+  m_LocalPosition: {x: 0.37, y: -0.78, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []

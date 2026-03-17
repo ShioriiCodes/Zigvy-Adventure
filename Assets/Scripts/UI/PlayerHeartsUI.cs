@@ -12,7 +12,7 @@ public class PlayerHeartsUI : MonoBehaviour
     public PlayerHealth2D playerHealth;
 
     [Header("Your 5 Hearts (pick one way)")]
-    [Tooltip("Easiest: drag the parent GameObject that has your 5 hearts as children. First 5 children = hearts.")]
+    [Tooltip("Drag the parent that has ONLY your 5 heart objects as direct children. First 5 children = hearts shown/hidden by HP. Do NOT put the jump button or other UI inside this container, or they will disappear when HP drops.")]
     public GameObject heartsContainer;
     [Tooltip("Or assign each heart individually. Ignored if Hearts Container is set.")]
     public GameObject[] heartObjects = new GameObject[5];
@@ -102,6 +102,8 @@ public class PlayerHeartsUI : MonoBehaviour
             {
                 for (int i = 0; i < maxHP; i++)
                     list.Add(t.GetChild(i).gameObject);
+                if (t.childCount > maxHP && logSetup)
+                    Debug.LogWarning($"{nameof(PlayerHeartsUI)}: Hearts Container has {t.childCount} children but only first {maxHP} are used as hearts. Extra children (e.g. Jump button) will be HIDDEN when HP drops. Move the jump button and other UI outside this container.", this);
             }
             else
             {

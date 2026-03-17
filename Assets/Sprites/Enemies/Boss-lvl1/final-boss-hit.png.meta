@@ -161,12 +161,12 @@ TextureImporter:
       name: final-boss-hit_0
       rect:
         serializedVersion: 2
-        x: 351
-        y: 6229
-        width: 1202
-        height: 989
+        x: 0
+        y: 5760
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -183,12 +183,12 @@ TextureImporter:
       name: final-boss-hit_1
       rect:
         serializedVersion: 2
-        x: 2292
-        y: 6241
-        width: 1202
-        height: 987
+        x: 1920
+        y: 5760
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -205,12 +205,12 @@ TextureImporter:
       name: final-boss-hit_2
       rect:
         serializedVersion: 2
-        x: 4233
-        y: 6251
-        width: 1202
-        height: 989
+        x: 3840
+        y: 5760
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -227,12 +227,12 @@ TextureImporter:
       name: final-boss-hit_3
       rect:
         serializedVersion: 2
-        x: 6164
-        y: 6257
-        width: 1202
-        height: 989
+        x: 5760
+        y: 5760
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -249,12 +249,12 @@ TextureImporter:
       name: final-boss-hit_4
       rect:
         serializedVersion: 2
-        x: 414
-        y: 4345
-        width: 1202
-        height: 988
+        x: 0
+        y: 3840
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -271,12 +271,12 @@ TextureImporter:
       name: final-boss-hit_5
       rect:
         serializedVersion: 2
-        x: 2348
-        y: 4347
-        width: 1202
-        height: 989
+        x: 1920
+        y: 3840
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -293,12 +293,12 @@ TextureImporter:
       name: final-boss-hit_6
       rect:
         serializedVersion: 2
-        x: 4275
-        y: 4345
-        width: 1202
-        height: 988
+        x: 3840
+        y: 3840
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -315,12 +315,12 @@ TextureImporter:
       name: final-boss-hit_7
       rect:
         serializedVersion: 2
-        x: 6216
-        y: 4323
-        width: 1199
-        height: 989
+        x: 5760
+        y: 3840
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -337,12 +337,12 @@ TextureImporter:
       name: final-boss-hit_8
       rect:
         serializedVersion: 2
-        x: 474
-        y: 2383
-        width: 1202
-        height: 989
+        x: 0
+        y: 1920
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -359,12 +359,12 @@ TextureImporter:
       name: final-boss-hit_9
       rect:
         serializedVersion: 2
-        x: 2402
-        y: 2373
-        width: 1202
-        height: 987
+        x: 1920
+        y: 1920
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -381,12 +381,12 @@ TextureImporter:
       name: final-boss-hit_10
       rect:
         serializedVersion: 2
-        x: 4330
-        y: 2365
-        width: 1202
-        height: 989
+        x: 3840
+        y: 1920
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -403,12 +403,12 @@ TextureImporter:
       name: final-boss-hit_11
       rect:
         serializedVersion: 2
-        x: 6234
-        y: 2365
-        width: 1202
-        height: 989
+        x: 5760
+        y: 1920
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -425,12 +425,12 @@ TextureImporter:
       name: final-boss-hit_12
       rect:
         serializedVersion: 2
-        x: 450
-        y: 457
-        width: 1202
-        height: 987
+        x: 0
+        y: 0
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -447,12 +447,12 @@ TextureImporter:
       name: final-boss-hit_13
       rect:
         serializedVersion: 2
-        x: 2346
-        y: 463
-        width: 1202
-        height: 989
+        x: 1920
+        y: 0
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -469,12 +469,12 @@ TextureImporter:
       name: final-boss-hit_14
       rect:
         serializedVersion: 2
-        x: 4234
-        y: 463
-        width: 1202
-        height: 989
+        x: 3840
+        y: 0
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -491,12 +491,12 @@ TextureImporter:
       name: final-boss-hit_15
       rect:
         serializedVersion: 2
-        x: 6129
-        y: 466
-        width: 1202
-        height: 989
+        x: 5760
+        y: 0
+        width: 1920
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -513,7 +513,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 490ec794c4fca7d4d9346b3983529be3
     internalID: 0
     vertices: []
     indices: 
@@ -521,7 +521,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":4.0},"gridSpriteSize":{"x":1920.0,"y":1920.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       final-boss-hit_0: -1317198393536624727
       final-boss-hit_1: 8228587691188640239

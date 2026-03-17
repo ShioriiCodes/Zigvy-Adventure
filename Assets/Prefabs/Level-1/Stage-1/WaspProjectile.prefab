@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 6226058626435055582}
   - component: {fileID: 3367562748127258456}
   - component: {fileID: 6757145312536470453}
+  - component: {fileID: -877857918132698991}
   m_Layer: 0
   m_Name: WaspProjectile
   m_TagString: Untagged
@@ -172,7 +173,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaspProjectile
   speed: 8
   spriteRotationOffset: 0
-  flipToFaceDirection: 1
+  faceDirectionOfTravel: 1
   damage: 1
   lifetime: 4
   groundLayer:
@@ -201,3 +202,19 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!111 &-877857918132698991
+Animation:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3643608523353425782}
+  m_Enabled: 1
+  serializedVersion: 4
+  m_Animation: {fileID: 0}
+  m_Animations: []
+  m_WrapMode: 0
+  m_PlayAutomatically: 1
+  m_AnimatePhysics: 0
+  m_UpdateMode: 0
+  m_CullingType: 0

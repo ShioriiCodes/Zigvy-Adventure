@@ -151,10 +151,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CameraFollow2D
   target: {fileID: 0}
-  offset: {x: 0, y: 0, z: -10}
+  offset: {x: 0, y: 0, z: 1}
   smoothTime: 0.4
   playerMovement: {fileID: 0}
   lookAheadDistance: 7
+  stageManagerForBounds: {fileID: 0}
   boundsFromObject: {fileID: 0}
   boundsObjectIncludeColliders: 0
   boundsFromRenderer: {fileID: 0}
